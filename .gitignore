@@ -1,0 +1,19 @@
+# 비밀 정보 — 절대 올리지 않음
+.env
+**/.env
+
+# 수집 원자료·산출물·학습 결과 (PC에서 KCPI.bat 으로 다시 만들어짐)
+kcpi_bok_ml/cache/
+kcpi_bok_ml/out/
+kcpi_bok_ml/models/
+
+# 압축 백업·원문 자료
+/_archive/
+/docs/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 직접 만든 압축본
+*.zip

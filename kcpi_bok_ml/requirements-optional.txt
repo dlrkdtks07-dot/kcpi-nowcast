@@ -1,0 +1,5 @@
+# Transformer 를 쓸 때만 필요. 용량이 크므로(CPU 빌드도 200MB+) 별도로 뒀다.
+#   pip install -r requirements-optional.txt
+# 참고: 현재 표본(139개월)에서는 Transformer 가 4종 중 꼴찌라 급하지 않다.
+#   2005~ 표본 확장 후에 다시 재보는 용도.
+torch>=2.0

@@ -1,0 +1,459 @@
+﻿name,weight,group,l6,l5,l4,l3,l2,l1,excluded
+쌀,4.2,01 식료품 및 비주류음료,grain_rice,grain,grain,food,noncore,total,False
+현미,0.4,01 식료품 및 비주류음료,grain_exrice,grain,grain,food,noncore,total,False
+찹쌀,0.5,01 식료품 및 비주류음료,grain_exrice,grain,grain,food,noncore,total,False
+보리쌀,0.2,01 식료품 및 비주류음료,grain_exrice,grain,grain,food,noncore,total,False
+콩,0.5,01 식료품 및 비주류음료,grain_exrice,grain,grain,food,noncore,total,False
+땅콩,0.1,01 식료품 및 비주류음료,agri_other,agri_other,agri_other,food,noncore,total,False
+혼식곡,0.4,01 식료품 및 비주류음료,grain_exrice,grain,grain,food,noncore,total,False
+밀가루,0.1,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+국수,0.7,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+라면,2.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+당면,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+두부,1.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+시리얼,0.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+부침가루,0.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+케이크,1.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+빵,6.8,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+떡,1.9,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+파스타면,0.1,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+국산쇠고기,8.6,01 식료품 및 비주류음료,livestock,livestock,livestock,food,noncore,total,False
+수입쇠고기,3.1,01 식료품 및 비주류음료,livestock,livestock,livestock,food,noncore,total,False
+돼지고기,9.8,01 식료품 및 비주류음료,livestock,livestock,livestock,food,noncore,total,False
+닭고기,1.5,01 식료품 및 비주류음료,livestock,livestock,livestock,food,noncore,total,False
+소시지,2.0,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+햄및베이컨,2.7,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+기타육류가공품,0.9,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+갈치,1.1,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+명태,0.7,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+조기,0.9,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+고등어,2.0,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+오징어,1.0,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+게,0.9,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+굴,0.4,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+조개,0.6,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+전복,0.5,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+새우,0.7,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+마른멸치,0.5,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+마른오징어,0.2,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+낙지,0.5,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+오징어채,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+북어채,0.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+어묵,0.8,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+맛살,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+수산물통조림,0.7,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+젓갈,0.7,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+우유,3.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+분유,0.5,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+치즈,0.7,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+발효유,2.0,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+달걀,3.0,01 식료품 및 비주류음료,livestock,livestock,livestock,food,noncore,total,False
+참기름,0.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+식용유,0.8,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+사과,2.3,01 식료품 및 비주류음료,fruit_top,fruit,fruit,food,noncore,total,False
+배,0.7,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+복숭아,1.0,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+포도,1.4,01 식료품 및 비주류음료,fruit_top,fruit,fruit,food,noncore,total,False
+밤,0.2,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+감,0.5,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+귤,1.8,01 식료품 및 비주류음료,fruit_top,fruit,fruit,food,noncore,total,False
+오렌지,0.4,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+참외,1.0,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+수박,1.0,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+딸기,1.5,01 식료품 및 비주류음료,fruit_top,fruit,fruit,food,noncore,total,False
+바나나,0.8,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+키위,0.4,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+블루베리,0.4,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+망고,0.4,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+체리,0.3,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+아보카도,0.1,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+파인애플,0.2,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+아몬드,0.2,01 식료품 및 비주류음료,fruit_rest,fruit,fruit,food,noncore,total,False
+과일가공품,1.0,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+배추,1.3,01 식료품 및 비주류음료,veg_top,veg,veg,food,noncore,total,False
+상추,0.6,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+시금치,0.3,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+양배추,0.2,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+미나리,0.2,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+깻잎,0.2,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+부추,0.2,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+무,0.6,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+열무,0.2,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+당근,0.3,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+감자,0.6,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+고구마,1.0,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+도라지,0.1,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+콩나물,0.5,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+버섯,0.9,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+오이,0.6,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+풋고추,0.6,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+호박,0.5,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+가지,0.2,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+토마토,1.3,01 식료품 및 비주류음료,veg_top,veg,veg,food,noncore,total,False
+파,0.9,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+양파,0.7,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+마늘,1.3,01 식료품 및 비주류음료,veg_top,veg,veg,food,noncore,total,False
+브로콜리,0.2,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+고사리,0.1,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+파프리카,0.6,01 식료품 및 비주류음료,veg_rest,veg,veg,food,noncore,total,False
+단무지,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+김,0.5,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+맛김,0.5,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+미역,0.3,01 식료품 및 비주류음료,fish,fish,fish,food,noncore,total,False
+초콜릿,0.5,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+사탕,0.8,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+껌,0.1,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+아이스크림,2.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+비스킷,1.9,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+스낵과자,2.9,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+파이,0.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+설탕,0.3,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+잼,0.1,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+꿀,0.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+물엿,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+고춧가루,1.6,01 식료품 및 비주류음료,agri_other,agri_other,agri_other,food,noncore,total,False
+참깨,0.6,01 식료품 및 비주류음료,agri_other,agri_other,agri_other,food,noncore,total,False
+생강,0.1,01 식료품 및 비주류음료,agri_other,agri_other,agri_other,food,noncore,total,False
+소금,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+간장,0.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+된장,0.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+양념소스,0.5,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+고추장,0.3,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+카레,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+식초,0.1,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+드레싱,0.2,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+혼합조미료,0.3,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+스프,0.3,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+이유식,0.3,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+김치,1.3,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+밑반찬,3.1,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+냉동식품,1.9,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+즉석식품,3.1,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+편의점도시락,0.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+삼각김밥,0.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+커피,2.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+차,0.9,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+주스,1.4,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+두유,0.8,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+생수,1.3,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+기능성음료,0.5,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+탄산음료,1.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+기타음료,0.6,01 식료품 및 비주류음료,proc_noncore,proc_noncore,proc_noncore,food,noncore,total,False
+소주,1.7,02 주류 및 담배,proc_core,proc_core,proc_core,coregoods,core,total,False
+과실주,0.8,02 주류 및 담배,proc_core,proc_core,proc_core,coregoods,core,total,False
+맥주,3.0,02 주류 및 담배,proc_core,proc_core,proc_core,coregoods,core,total,False
+막걸리,0.5,02 주류 및 담배,proc_core,proc_core,proc_core,coregoods,core,total,False
+양주,0.4,02 주류 및 담배,proc_core,proc_core,proc_core,coregoods,core,total,False
+약주,0.1,02 주류 및 담배,proc_core,proc_core,proc_core,coregoods,core,total,False
+담배,9.3,02 주류 및 담배,,,,,,total,True
+남자외의,4.4,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+남자상의,1.5,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+남자하의,1.3,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+남자내의,0.7,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+여자외의,6.2,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+원피스,1.8,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+여자상의,1.5,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+여자하의,2.4,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+여자내의,1.8,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+점퍼,3.3,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+티셔츠,4.6,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+스웨터,0.6,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+청바지,1.6,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+운동복,2.3,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+등산복,0.5,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+유아동복,4.6,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+양말,0.9,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+모자,0.6,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+장갑,0.2,03 의류 및 신발,textile,textile,textile,textile,core,total,False
+의복수선료,0.2,03 의류 및 신발,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+세탁료,1.1,03 의류 및 신발,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+아동화,0.9,03 의류 및 신발,indust_other,indust_other,indust_other,coregoods,core,total,False
+구두,2.0,03 의류 및 신발,indust_other,indust_other,indust_other,coregoods,core,total,False
+운동화,4.4,03 의류 및 신발,indust_other,indust_other,indust_other,coregoods,core,total,False
+실내화,0.2,03 의류 및 신발,indust_other,indust_other,indust_other,coregoods,core,total,False
+전세,54.2,"04 주택, 수도, 전기 및 연료",jeonse,jeonse,rent,rent,core,total,False
+월세,44.9,"04 주택, 수도, 전기 및 연료",wolse,wolse,rent,rent,core,total,False
+주택수선재료,3.4,"04 주택, 수도, 전기 및 연료",persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+설비수리비,5.9,"04 주택, 수도, 전기 및 연료",persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+상수도료,4.5,"04 주택, 수도, 전기 및 연료",water,water,water,coregoods,core,total,False
+하수도료,3.1,"04 주택, 수도, 전기 및 연료",pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+공동주택관리비,21.8,"04 주택, 수도, 전기 및 연료",persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+쓰레기봉투료,0.7,"04 주택, 수도, 전기 및 연료",pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+정화조청소료,0.5,"04 주택, 수도, 전기 및 연료",pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+전기료,16.1,"04 주택, 수도, 전기 및 연료",electric,electric,egh,energy,noncore,total,False
+도시가스,11.5,"04 주택, 수도, 전기 및 연료",citygas,citygas,egh,energy,noncore,total,False
+취사용LPG,0.9,"04 주택, 수도, 전기 및 연료",indust_other,indust_other,indust_other,coregoods,core,total,False
+등유,2.4,"04 주택, 수도, 전기 및 연료",oil_other,oil_other,petro,energy,noncore,total,False
+지역난방비,1.6,"04 주택, 수도, 전기 및 연료",distheat,distheat,egh,energy,noncore,total,False
+부탄가스,0.1,"04 주택, 수도, 전기 및 연료",indust_other,indust_other,indust_other,coregoods,core,total,False
+장롱,1.3,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+침대,2.7,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+거실장,0.4,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+소파,1.3,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+책상,0.4,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+의자,0.4,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+식탁,0.9,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+싱크대,1.3,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+침구,2.6,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+커튼,0.4,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+전기밥솥,0.5,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+가스레인지,0.4,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+전자레인지,0.1,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+전기레인지,0.2,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+냉장고,2.4,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+김치냉장고,1.1,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+에어컨,1.5,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+선풍기,0.4,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+공기청정기,0.6,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+세탁기,1.0,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+의류건조기,1.1,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+식기세척기,0.2,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+청소기,1.1,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+소형주방가전,0.8,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+보온매트,0.4,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+가전제품수리비,2.4,05 가정용품 및 가사 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+가전제품렌탈비,2.5,05 가정용품 및 가사 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+식기,0.8,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+컵,0.5,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+솥,0.2,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+프라이팬,0.6,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+냄비,0.5,05 가정용품 및 가사 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+수저,0.3,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+밀폐용기,0.7,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+부엌용용구,0.4,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+보일러,1.5,05 가정용품 및 가사 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+건전지,0.3,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+소형가사용품,1.3,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+세탁세제,1.7,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+섬유유연제,0.1,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+전구,0.2,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+부엌용세제,0.6,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+청소용세제,0.2,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+살충제,0.3,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+가정용비닐용품,0.6,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+키친타월,1.0,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+방향제,0.3,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+습기제거제,0.1,05 가정용품 및 가사 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+가사도우미료,2.4,05 가정용품 및 가사 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+간병도우미료,2.6,05 가정용품 및 가사 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+감기약,0.4,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+진통제,0.4,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+소화제,0.3,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+위장약,0.2,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+진해거담제,0.2,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+소염진통제,0.6,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+피부질환제,0.3,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+치과구강용약,0.3,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+조제약,5.8,06 보건,med_rx,med_rx,medicine,coregoods,core,total,False
+한방약,2.7,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+인삼,0.3,06 보건,herb,herb,herb,coregoods,core,total,False
+홍삼,1.1,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+비타민제,1.2,06 보건,med_otc,med_otc,medicine,coregoods,core,total,False
+건강기능식품,6.5,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+유산균,1.2,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+병원약품,3.5,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+종이기저귀,1.4,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+생리대,1.0,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+마스크,1.6,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+반창고,0.1,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+안경,1.0,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+콘택트렌즈,1.4,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+의료측정기,0.2,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+보청기,0.6,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+건강기기렌탈비,1.5,06 보건,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+치료재료,1.5,06 보건,indust_other,indust_other,indust_other,coregoods,core,total,False
+외래진료비,20.5,06 보건,pubsvc1,pubsvc1,pubsvc,pubsvc,core,total,False
+건강검진비,1.2,06 보건,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+한방진료비,1.0,06 보건,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+약국조제료,1.8,06 보건,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+치과진료비,6.1,06 보건,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+치과보철료,6.8,06 보건,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+입원진료비,10.2,06 보건,pubsvc1,pubsvc1,pubsvc,pubsvc,core,total,False
+병원검사료,1.1,06 보건,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+소형승용차,1.0,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+중형승용차,1.0,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+대형승용차,3.2,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+경승용차,0.6,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+다목적승용차,7.7,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+수입승용차,9.3,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+전기동력차,5.1,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+자전거,0.5,07 교통,vehicle,vehicle,vehicle,durable,core,total,False
+휘발유,24.1,07 교통,gasoline,gasoline,petro,energy,noncore,total,False
+경유,16.3,07 교통,diesel,diesel,petro,energy,noncore,total,False
+자동차용LPG,2.8,07 교통,oil_other,oil_other,petro,energy,noncore,total,False
+자동차용품,0.9,07 교통,indust_other,indust_other,indust_other,coregoods,core,total,False
+블랙박스,0.2,07 교통,indust_other,indust_other,indust_other,coregoods,core,total,False
+자동차타이어,0.9,07 교통,indust_other,indust_other,indust_other,coregoods,core,total,False
+자동차수리비,6.3,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+엔진오일교체료,1.0,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+세차료,0.5,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+자동차학원비,0.5,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+주차료,1.2,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+도로통행료,1.7,07 교통,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+승용차임차료,3.2,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+대리운전이용료,0.4,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+자동차검사료,0.3,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+열차료,1.7,07 교통,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+도시철도료,2.2,07 교통,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+시내버스료,6.8,07 교통,pubsvc1,pubsvc1,pubsvc,pubsvc,core,total,False
+시외버스료,1.0,07 교통,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+택시료,3.2,07 교통,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+국내항공료,1.0,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+국제항공료,2.9,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+여객선료,0.2,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+이삿짐운송료,1.0,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+택배이용료,1.9,07 교통,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+우편료,0.1,08 통신,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+휴대전화기,10.4,08 통신,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+유선전화료,0.4,08 통신,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+휴대전화료,29.8,08 통신,pubsvc1,pubsvc1,pubsvc,pubsvc,core,total,False
+인터넷이용료,5.5,08 통신,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+휴대전화기수리비,0.4,08 통신,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+TV,1.9,09 오락 및 문화,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+영상음향기기,0.9,09 오락 및 문화,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+컴퓨터,3.0,09 오락 및 문화,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+컴퓨터수리비,0.1,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+휴대용멀티미디어기기,1.2,09 오락 및 문화,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+컴퓨터소모품,0.7,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+저장장치,0.1,09 오락 및 문화,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+악기,0.3,09 오락 및 문화,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+헬스기구,1.1,09 오락 및 문화,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+장난감,2.9,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+레저용품,1.6,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+운동용품,2.1,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+화초,0.7,09 오락 및 문화,herb,herb,herb,coregoods,core,total,False
+원예용품,0.4,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+반려동물용품,3.3,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+반려동물관리비,2.6,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+수영장이용료,0.2,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+볼링장이용료,0.2,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+헬스클럽이용료,1.5,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+골프연습장이용료,2.3,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+골프장이용료,3.0,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+당구장이용료,0.5,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+노래방이용료,0.5,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+PC방이용료,0.3,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+놀이시설이용료,2.3,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+운동경기관람료,0.2,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+영화관람료,1.0,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+공연예술관람료,0.7,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+관람시설이용료,0.6,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+독서실비,0.8,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+문화강습료,0.9,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+온라인콘텐츠이용료,8.0,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+방송수신료,2.4,09 오락 및 문화,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+사진서비스료,1.7,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+유아용학습교재,0.3,09 오락 및 문화,publication,publication,publication,coregoods,core,total,False
+초등학교학습서,0.6,09 오락 및 문화,publication,publication,publication,coregoods,core,total,False
+중학교학습서,0.6,09 오락 및 문화,publication,publication,publication,coregoods,core,total,False
+고등학교학습서,0.6,09 오락 및 문화,publication,publication,publication,coregoods,core,total,False
+대학교재,0.2,09 오락 및 문화,publication,publication,publication,coregoods,core,total,False
+서적,1.5,09 오락 및 문화,publication,publication,publication,coregoods,core,total,False
+신문,0.4,09 오락 및 문화,publication,publication,publication,coregoods,core,total,False
+종이문구,0.5,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+기타문구,0.1,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+필기구,0.4,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+회화용구,0.2,09 오락 및 문화,indust_other,indust_other,indust_other,coregoods,core,total,False
+국내단체여행비,2.0,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+해외단체여행비,5.5,09 오락 및 문화,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+유치원납입금,1.8,10 교육,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+전문대학납입금,1.1,10 교육,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+국공립대학교납입금,1.4,10 교육,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+사립대학교납입금,8.6,10 교육,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+국공립대학원납입금,0.4,10 교육,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+사립대학원납입금,1.6,10 교육,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+초등학생학원비,7.6,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+중학생학원비,13.8,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+고등학생학원비,13.8,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+음악학원비,3.0,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+미술학원비,2.6,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+운동학원비,5.7,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+전산학원비,0.5,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+가정학습지,3.5,10 교육,indust_other,indust_other,indust_other,coregoods,core,total,False
+이러닝이용료,0.7,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+학교보충교육비,1.4,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+기타학원비,0.2,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+취업학원비,2.0,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+외국어학원비,0.5,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+운동강습료,3.7,10 교육,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+김치찌개백반,4.8,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+된장찌개백반,4.3,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+비빔밥,2.4,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+설렁탕,2.0,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+갈비탕,2.2,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+삼계탕,2.2,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+해물찜,4.1,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+해장국,5.0,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+불고기,1.1,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+쇠고기(외식),8.3,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+돼지갈비(외식),6.1,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+삼겹살(외식),7.2,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+오리고기(외식),1.5,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+냉면,2.4,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+칼국수,2.7,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+죽(외식),1.7,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+생선초밥,2.7,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+생선회(외식),10.3,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+자장면,2.2,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+짬뽕,2.4,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+탕수육,2.1,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+볶음밥,0.9,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+돈가스,2.2,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+스테이크,1.5,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+스파게티,1.5,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+라면(외식),0.7,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+김밥,3.4,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+떡볶이,3.1,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+치킨,8.6,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+햄버거,4.3,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+피자,4.1,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+쌀국수,0.6,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+커피(외식),8.8,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+기타음료(외식),0.5,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+소주(외식),2.5,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+맥주(외식),4.8,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+막걸리(외식),0.3,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+구내식당식사비,11.9,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+도시락,0.6,11 음식 및 숙박,dining,dining,dining,dining,core,total,False
+호텔숙박료,2.1,11 음식 및 숙박,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+여관숙박료,1.5,11 음식 및 숙박,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+콘도이용료,0.8,11 음식 및 숙박,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+학교기숙사비,0.9,11 음식 및 숙박,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+휴양시설이용료,1.4,11 음식 및 숙박,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+목욕료,0.6,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+찜질방이용료,0.6,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+이발료,0.3,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+미용료,7.3,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+뷰티미용료,2.2,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+면도기,0.4,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+헤어드라이어,0.7,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+칫솔,0.4,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+치약,0.5,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+비누,0.3,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+샴푸,1.0,12 기타 상품 및 서비스,cosmetics,cosmetics,cosmetics,coregoods,core,total,False
+바디워시,0.5,12 기타 상품 및 서비스,cosmetics,cosmetics,cosmetics,coregoods,core,total,False
+화장지,1.3,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+기초화장품,4.5,12 기타 상품 및 서비스,cosmetics,cosmetics,cosmetics,coregoods,core,total,False
+기능성화장품,3.7,12 기타 상품 및 서비스,cosmetics,cosmetics,cosmetics,coregoods,core,total,False
+색조화장품,0.7,12 기타 상품 및 서비스,cosmetics,cosmetics,cosmetics,coregoods,core,total,False
+모발염색약,0.7,12 기타 상품 및 서비스,cosmetics,cosmetics,cosmetics,coregoods,core,total,False
+구강세정제,0.2,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+손목시계,0.6,12 기타 상품 및 서비스,durable_exveh,durable_exveh,durable_exveh,durable,core,total,False
+장신구,1.0,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+가방,2.7,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+핸드백,1.4,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+우산,0.2,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+유모차,0.2,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+선글라스,0.4,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+지갑,0.5,12 기타 상품 및 서비스,indust_other,indust_other,indust_other,coregoods,core,total,False
+산후조리원이용료,0.7,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+보육시설이용료,0.7,12 기타 상품 및 서비스,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+요양시설이용료,0.9,12 기타 상품 및 서비스,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+보험서비스료,8.6,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+자동차보험료,3.7,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+금융수수료,0.2,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+부동산중개수수료,0.8,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+행정수수료,1.1,12 기타 상품 및 서비스,pubsvc2,pubsvc2,pubsvc,pubsvc,core,total,False
+대입전형료,0.1,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+시험응시료,0.4,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False
+장례비,2.6,12 기타 상품 및 서비스,persvc_exdin,persvc_exdin,persvc,persvc,core,total,False

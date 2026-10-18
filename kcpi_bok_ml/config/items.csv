@@ -1,0 +1,459 @@
+code,name,group,nature,weight,review,model,core_fe,core_ap,source_type,source_name
+I0001,쌀,01 식료품 및 비주류음료,농산물,4.2,False,bridge_agri,False,True,PROXY,가락시장 농산물 브리지
+I0002,현미,01 식료품 및 비주류음료,공업제품,0.4,True,bridge_agri,False,True,PROXY,가락시장 농산물 브리지
+I0003,찹쌀,01 식료품 및 비주류음료,농산물,0.5,False,bridge_agri,False,True,PROXY,가락시장 농산물 브리지
+I0004,보리쌀,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,True,PROXY,가락시장 농산물 브리지
+I0005,콩,01 식료품 및 비주류음료,농산물,0.5,False,bridge_agri,False,True,PROXY,가락시장 농산물 브리지
+I0006,땅콩,01 식료품 및 비주류음료,농산물,0.1,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0007,혼식곡,01 식료품 및 비주류음료,공업제품,0.4,True,bridge_agri,False,True,PROXY,가락시장 농산물 브리지
+I0008,밀가루,01 식료품 및 비주류음료,가공식품,0.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0009,국수,01 식료품 및 비주류음료,가공식품,0.7,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0010,라면,01 식료품 및 비주류음료,가공식품,2.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0011,당면,01 식료품 및 비주류음료,가공식품,0.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0012,두부,01 식료품 및 비주류음료,가공식품,1.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0013,시리얼,01 식료품 및 비주류음료,가공식품,0.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0014,부침가루,01 식료품 및 비주류음료,가공식품,0.6,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0015,케이크,01 식료품 및 비주류음료,공업제품,1.6,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0016,빵,01 식료품 및 비주류음료,가공식품,6.8,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0017,떡,01 식료품 및 비주류음료,공업제품,1.9,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0018,파스타면,01 식료품 및 비주류음료,농산물,0.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0019,국산쇠고기,01 식료품 및 비주류음료,축산물,8.6,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0020,수입쇠고기,01 식료품 및 비주류음료,축산물,3.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0021,돼지고기,01 식료품 및 비주류음료,축산물,9.8,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0022,닭고기,01 식료품 및 비주류음료,축산물,1.5,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0023,소시지,01 식료품 및 비주류음료,가공식품,2.0,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0024,햄및베이컨,01 식료품 및 비주류음료,가공식품,2.7,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0025,기타육류가공품,01 식료품 및 비주류음료,공업제품,0.9,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0026,갈치,01 식료품 및 비주류음료,수산물,1.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0027,명태,01 식료품 및 비주류음료,수산물,0.7,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0028,조기,01 식료품 및 비주류음료,수산물,0.9,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0029,고등어,01 식료품 및 비주류음료,수산물,2.0,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0030,오징어,01 식료품 및 비주류음료,수산물,1.0,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0031,게,01 식료품 및 비주류음료,수산물,0.9,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0032,굴,01 식료품 및 비주류음료,수산물,0.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0033,조개,01 식료품 및 비주류음료,수산물,0.6,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0034,전복,01 식료품 및 비주류음료,수산물,0.5,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0035,새우,01 식료품 및 비주류음료,수산물,0.7,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0036,마른멸치,01 식료품 및 비주류음료,수산물,0.5,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0037,마른오징어,01 식료품 및 비주류음료,수산물,0.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0038,낙지,01 식료품 및 비주류음료,수산물,0.5,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0039,오징어채,01 식료품 및 비주류음료,수산물,0.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0040,북어채,01 식료품 및 비주류음료,수산물,0.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0041,어묵,01 식료품 및 비주류음료,가공식품,0.8,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0042,맛살,01 식료품 및 비주류음료,가공식품,0.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0043,수산물통조림,01 식료품 및 비주류음료,가공식품,0.7,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0044,젓갈,01 식료품 및 비주류음료,가공식품,0.7,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0045,우유,01 식료품 및 비주류음료,가공식품,3.4,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0046,분유,01 식료품 및 비주류음료,가공식품,0.5,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0047,치즈,01 식료품 및 비주류음료,가공식품,0.7,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0048,발효유,01 식료품 및 비주류음료,공업제품,2.0,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0049,달걀,01 식료품 및 비주류음료,축산물,3.0,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0050,참기름,01 식료품 및 비주류음료,가공식품,0.6,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0051,식용유,01 식료품 및 비주류음료,가공식품,0.8,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0052,사과,01 식료품 및 비주류음료,농산물,2.3,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0053,배,01 식료품 및 비주류음료,농산물,0.7,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0054,복숭아,01 식료품 및 비주류음료,농산물,1.0,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0055,포도,01 식료품 및 비주류음료,농산물,1.4,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0056,밤,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0057,감,01 식료품 및 비주류음료,농산물,0.5,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0058,귤,01 식료품 및 비주류음료,농산물,1.8,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0059,오렌지,01 식료품 및 비주류음료,농산물,0.4,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0060,참외,01 식료품 및 비주류음료,농산물,1.0,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0061,수박,01 식료품 및 비주류음료,농산물,1.0,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0062,딸기,01 식료품 및 비주류음료,농산물,1.5,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0063,바나나,01 식료품 및 비주류음료,농산물,0.8,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0064,키위,01 식료품 및 비주류음료,농산물,0.4,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0065,블루베리,01 식료품 및 비주류음료,농산물,0.4,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0066,망고,01 식료품 및 비주류음료,농산물,0.4,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0067,체리,01 식료품 및 비주류음료,농산물,0.3,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0068,아보카도,01 식료품 및 비주류음료,공업제품,0.1,True,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0069,파인애플,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0070,아몬드,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0071,과일가공품,01 식료품 및 비주류음료,공업제품,1.0,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0072,배추,01 식료품 및 비주류음료,농산물,1.3,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0073,상추,01 식료품 및 비주류음료,농산물,0.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0074,시금치,01 식료품 및 비주류음료,농산물,0.3,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0075,양배추,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0076,미나리,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0077,깻잎,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0078,부추,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0079,무,01 식료품 및 비주류음료,농산물,0.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0080,열무,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0081,당근,01 식료품 및 비주류음료,농산물,0.3,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0082,감자,01 식료품 및 비주류음료,농산물,0.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0083,고구마,01 식료품 및 비주류음료,농산물,1.0,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0084,도라지,01 식료품 및 비주류음료,공업제품,0.1,True,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0085,콩나물,01 식료품 및 비주류음료,농산물,0.5,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0086,버섯,01 식료품 및 비주류음료,농산물,0.9,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0087,오이,01 식료품 및 비주류음료,농산물,0.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0088,풋고추,01 식료품 및 비주류음료,농산물,0.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0089,호박,01 식료품 및 비주류음료,농산물,0.5,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0090,가지,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0091,토마토,01 식료품 및 비주류음료,농산물,1.3,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0092,파,01 식료품 및 비주류음료,농산물,0.9,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0093,양파,01 식료품 및 비주류음료,농산물,0.7,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0094,마늘,01 식료품 및 비주류음료,농산물,1.3,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0095,브로콜리,01 식료품 및 비주류음료,농산물,0.2,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0096,고사리,01 식료품 및 비주류음료,공업제품,0.1,True,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0097,파프리카,01 식료품 및 비주류음료,농산물,0.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0098,단무지,01 식료품 및 비주류음료,농산물,0.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0099,김,01 식료품 및 비주류음료,공업제품,0.5,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0100,맛김,01 식료품 및 비주류음료,공업제품,0.5,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0101,미역,01 식료품 및 비주류음료,수산물,0.3,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0102,초콜릿,01 식료품 및 비주류음료,가공식품,0.5,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0103,사탕,01 식료품 및 비주류음료,가공식품,0.8,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0104,껌,01 식료품 및 비주류음료,가공식품,0.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0105,아이스크림,01 식료품 및 비주류음료,가공식품,2.6,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0106,비스킷,01 식료품 및 비주류음료,개인서비스,1.9,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0107,스낵과자,01 식료품 및 비주류음료,외식,2.9,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0108,파이,01 식료품 및 비주류음료,농산물,0.6,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0109,설탕,01 식료품 및 비주류음료,가공식품,0.3,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0110,잼,01 식료품 및 비주류음료,가공식품,0.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0111,꿀,01 식료품 및 비주류음료,가공식품,0.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0112,물엿,01 식료품 및 비주류음료,공업제품,0.2,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0113,고춧가루,01 식료품 및 비주류음료,농산물,1.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0114,참깨,01 식료품 및 비주류음료,농산물,0.6,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0115,생강,01 식료품 및 비주류음료,농산물,0.1,False,bridge_agri,False,False,PROXY,가락시장 농산물 브리지
+I0116,소금,01 식료품 및 비주류음료,가공식품,0.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0117,간장,01 식료품 및 비주류음료,가공식품,0.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0118,된장,01 식료품 및 비주류음료,가공식품,0.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0119,양념소스,01 식료품 및 비주류음료,공업제품,0.5,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0120,고추장,01 식료품 및 비주류음료,가공식품,0.3,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0121,카레,01 식료품 및 비주류음료,가공식품,0.2,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0122,식초,01 식료품 및 비주류음료,가공식품,0.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0123,드레싱,01 식료품 및 비주류음료,공업제품,0.2,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0124,혼합조미료,01 식료품 및 비주류음료,가공식품,0.3,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0125,스프,01 식료품 및 비주류음료,공업제품,0.3,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0126,이유식,01 식료품 및 비주류음료,공업제품,0.3,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0127,김치,01 식료품 및 비주류음료,가공식품,1.3,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0128,밑반찬,01 식료품 및 비주류음료,공업제품,3.1,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0129,냉동식품,01 식료품 및 비주류음료,가공식품,1.9,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0130,즉석식품,01 식료품 및 비주류음료,가공식품,3.1,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0131,편의점도시락,01 식료품 및 비주류음료,공업제품,0.4,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0132,삼각김밥,01 식료품 및 비주류음료,외식,0.4,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0133,커피,01 식료품 및 비주류음료,가공식품,2.6,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0134,차,01 식료품 및 비주류음료,가공식품,0.9,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0135,주스,01 식료품 및 비주류음료,가공식품,1.4,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0136,두유,01 식료품 및 비주류음료,가공식품,0.8,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0137,생수,01 식료품 및 비주류음료,가공식품,1.3,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0138,기능성음료,01 식료품 및 비주류음료,개인서비스,0.5,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0139,탄산음료,01 식료품 및 비주류음료,가공식품,1.6,False,sar,False,True,MODEL,KOSIS 과거 CPI
+I0140,기타음료,01 식료품 및 비주류음료,개인서비스,0.6,True,sar,False,True,MODEL,KOSIS 과거 CPI
+I0141,소주,02 주류 및 담배,가공식품,1.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0142,과실주,02 주류 및 담배,공업제품,0.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0143,맥주,02 주류 및 담배,가공식품,3.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0144,막걸리,02 주류 및 담배,가공식품,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0145,양주,02 주류 및 담배,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0146,약주,02 주류 및 담배,가공식품,0.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0147,담배,02 주류 및 담배,농산물,9.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0148,남자외의,03 의류 및 신발,공업제품,4.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0149,남자상의,03 의류 및 신발,공업제품,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0150,남자하의,03 의류 및 신발,공업제품,1.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0151,남자내의,03 의류 및 신발,공업제품,0.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0152,여자외의,03 의류 및 신발,공업제품,6.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0153,원피스,03 의류 및 신발,공업제품,1.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0154,여자상의,03 의류 및 신발,공업제품,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0155,여자하의,03 의류 및 신발,공업제품,2.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0156,여자내의,03 의류 및 신발,공업제품,1.8,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0157,점퍼,03 의류 및 신발,공업제품,3.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0158,티셔츠,03 의류 및 신발,공업제품,4.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0159,스웨터,03 의류 및 신발,공업제품,0.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0160,청바지,03 의류 및 신발,공업제품,1.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0161,운동복,03 의류 및 신발,공업제품,2.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0162,등산복,03 의류 및 신발,공업제품,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0163,유아동복,03 의류 및 신발,공업제품,4.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0164,양말,03 의류 및 신발,공업제품,0.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0165,모자,03 의류 및 신발,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0166,장갑,03 의류 및 신발,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0167,의복수선료,03 의류 및 신발,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0168,세탁료,03 의류 및 신발,개인서비스,1.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0169,아동화,03 의류 및 신발,공업제품,0.9,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0170,구두,03 의류 및 신발,공업제품,2.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0171,운동화,03 의류 및 신발,공업제품,4.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0172,실내화,03 의류 및 신발,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0173,전세,"04 주택, 수도, 전기 및 연료",집세,54.2,False,ar_persist,True,True,MODEL,KOSIS 집세 AR(1)
+I0174,월세,"04 주택, 수도, 전기 및 연료",집세,44.9,False,ar_persist,True,True,MODEL,KOSIS 집세 AR(1)
+I0175,주택수선재료,"04 주택, 수도, 전기 및 연료",개인서비스,3.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0176,설비수리비,"04 주택, 수도, 전기 및 연료",개인서비스,5.9,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0177,상수도료,"04 주택, 수도, 전기 및 연료",전기가스수도,4.5,False,event,True,True,EVENT,공공요금 이벤트/과거 CPI
+I0178,하수도료,"04 주택, 수도, 전기 및 연료",공공서비스,3.1,False,event,True,True,EVENT,공공요금 이벤트/과거 CPI
+I0179,공동주택관리비,"04 주택, 수도, 전기 및 연료",개인서비스,21.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0180,쓰레기봉투료,"04 주택, 수도, 전기 및 연료",개인서비스,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0181,정화조청소료,"04 주택, 수도, 전기 및 연료",개인서비스,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0182,전기료,"04 주택, 수도, 전기 및 연료",전기가스수도,16.1,False,event,False,True,EVENT,공공요금 이벤트/과거 CPI
+I0183,도시가스,"04 주택, 수도, 전기 및 연료",전기가스수도,11.5,False,event,False,False,EVENT,공공요금 이벤트/과거 CPI
+I0184,취사용LPG,"04 주택, 수도, 전기 및 연료",전기가스수도,0.9,False,bridge_oil,False,False,PROXY,오피넷 유가 브리지
+I0185,등유,"04 주택, 수도, 전기 및 연료",석유류,2.4,False,bridge_oil,False,False,PROXY,오피넷 유가 브리지
+I0186,지역난방비,"04 주택, 수도, 전기 및 연료",전기가스수도,1.6,False,event,False,True,EVENT,공공요금 이벤트/과거 CPI
+I0187,부탄가스,"04 주택, 수도, 전기 및 연료",공업제품,0.1,True,bridge_oil,False,True,PROXY,오피넷 유가 브리지
+I0188,장롱,05 가정용품 및 가사 서비스,공업제품,1.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0189,침대,05 가정용품 및 가사 서비스,공업제품,2.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0190,거실장,05 가정용품 및 가사 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0191,소파,05 가정용품 및 가사 서비스,농산물,1.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0192,책상,05 가정용품 및 가사 서비스,공업제품,0.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0193,의자,05 가정용품 및 가사 서비스,공업제품,0.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0194,식탁,05 가정용품 및 가사 서비스,공업제품,0.9,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0195,싱크대,05 가정용품 및 가사 서비스,공업제품,1.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0196,침구,05 가정용품 및 가사 서비스,공업제품,2.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0197,커튼,05 가정용품 및 가사 서비스,공업제품,0.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0198,전기밥솥,05 가정용품 및 가사 서비스,공업제품,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0199,가스레인지,05 가정용품 및 가사 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0200,전자레인지,05 가정용품 및 가사 서비스,공업제품,0.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0201,전기레인지,05 가정용품 및 가사 서비스,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0202,냉장고,05 가정용품 및 가사 서비스,공업제품,2.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0203,김치냉장고,05 가정용품 및 가사 서비스,가공식품,1.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0204,에어컨,05 가정용품 및 가사 서비스,공업제품,1.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0205,선풍기,05 가정용품 및 가사 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0206,공기청정기,05 가정용품 및 가사 서비스,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0207,세탁기,05 가정용품 및 가사 서비스,공업제품,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0208,의류건조기,05 가정용품 및 가사 서비스,수산물,1.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0209,식기세척기,05 가정용품 및 가사 서비스,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0210,청소기,05 가정용품 및 가사 서비스,개인서비스,1.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0211,소형주방가전,05 가정용품 및 가사 서비스,공업제품,0.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0212,보온매트,05 가정용품 및 가사 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0213,가전제품수리비,05 가정용품 및 가사 서비스,개인서비스,2.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0214,가전제품렌탈비,05 가정용품 및 가사 서비스,개인서비스,2.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0215,식기,05 가정용품 및 가사 서비스,공업제품,0.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0216,컵,05 가정용품 및 가사 서비스,공업제품,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0217,솥,05 가정용품 및 가사 서비스,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0218,프라이팬,05 가정용품 및 가사 서비스,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0219,냄비,05 가정용품 및 가사 서비스,공업제품,0.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0220,수저,05 가정용품 및 가사 서비스,공업제품,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0221,밀폐용기,05 가정용품 및 가사 서비스,공업제품,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0222,부엌용용구,05 가정용품 및 가사 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0223,보일러,05 가정용품 및 가사 서비스,공업제품,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0224,건전지,05 가정용품 및 가사 서비스,공업제품,0.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0225,소형가사용품,05 가정용품 및 가사 서비스,공업제품,1.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0226,세탁세제,05 가정용품 및 가사 서비스,공업제품,1.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0227,섬유유연제,05 가정용품 및 가사 서비스,공업제품,0.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0228,전구,05 가정용품 및 가사 서비스,공업제품,0.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0229,부엌용세제,05 가정용품 및 가사 서비스,공업제품,0.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0230,청소용세제,05 가정용품 및 가사 서비스,공업제품,0.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0231,살충제,05 가정용품 및 가사 서비스,공업제품,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0232,가정용비닐용품,05 가정용품 및 가사 서비스,개인서비스,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0233,키친타월,05 가정용품 및 가사 서비스,공업제품,1.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0234,방향제,05 가정용품 및 가사 서비스,공업제품,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0235,습기제거제,05 가정용품 및 가사 서비스,공업제품,0.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0236,가사도우미료,05 가정용품 및 가사 서비스,개인서비스,2.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0237,간병도우미료,05 가정용품 및 가사 서비스,개인서비스,2.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0238,감기약,06 보건,농산물,0.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0239,진통제,06 보건,공업제품,0.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0240,소화제,06 보건,공업제품,0.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0241,위장약,06 보건,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0242,진해거담제,06 보건,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0243,소염진통제,06 보건,공업제품,0.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0244,피부질환제,06 보건,공업제품,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0245,치과구강용약,06 보건,공업제품,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0246,조제약,06 보건,공업제품,5.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0247,한방약,06 보건,공업제품,2.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0248,인삼,06 보건,공업제품,0.3,True,bridge_agri,True,False,PROXY,가락시장 농산물 브리지
+I0249,홍삼,06 보건,공업제품,1.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0250,비타민제,06 보건,공업제품,1.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0251,건강기능식품,06 보건,공업제품,6.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0252,유산균,06 보건,공업제품,1.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0253,병원약품,06 보건,공업제품,3.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0254,종이기저귀,06 보건,공업제품,1.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0255,생리대,06 보건,공업제품,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0256,마스크,06 보건,공업제품,1.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0257,반창고,06 보건,공업제품,0.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0258,안경,06 보건,공업제품,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0259,콘택트렌즈,06 보건,공업제품,1.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0260,의료측정기,06 보건,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0261,보청기,06 보건,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0262,건강기기렌탈비,06 보건,개인서비스,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0263,치료재료,06 보건,개인서비스,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0264,외래진료비,06 보건,공공서비스,20.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0265,건강검진비,06 보건,공공서비스,1.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0266,한방진료비,06 보건,공공서비스,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0267,약국조제료,06 보건,개인서비스,1.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0268,치과진료비,06 보건,공공서비스,6.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0269,치과보철료,06 보건,개인서비스,6.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0270,입원진료비,06 보건,공공서비스,10.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0271,병원검사료,06 보건,개인서비스,1.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0272,소형승용차,07 교통,가공식품,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0273,중형승용차,07 교통,가공식품,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0274,대형승용차,07 교통,가공식품,3.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0275,경승용차,07 교통,가공식품,0.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0276,다목적승용차,07 교통,가공식품,7.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0277,수입승용차,07 교통,가공식품,9.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0278,전기동력차,07 교통,가공식품,5.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0279,자전거,07 교통,공업제품,0.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0280,휘발유,07 교통,석유류,24.1,False,bridge_oil,False,False,DIRECT,오피넷 일별 전국 휘발유
+I0281,경유,07 교통,석유류,16.3,False,bridge_oil,False,False,PROXY,오피넷 유가 브리지
+I0282,자동차용LPG,07 교통,석유류,2.8,False,bridge_oil,False,False,PROXY,오피넷 유가 브리지
+I0283,자동차용품,07 교통,가공식품,0.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0284,블랙박스,07 교통,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0285,자동차타이어,07 교통,가공식품,0.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0286,자동차수리비,07 교통,가공식품,6.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0287,엔진오일교체료,07 교통,개인서비스,1.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0288,세차료,07 교통,가공식품,0.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0289,자동차학원비,07 교통,가공식품,0.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0290,주차료,07 교통,가공식품,1.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0291,도로통행료,07 교통,개인서비스,1.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0292,승용차임차료,07 교통,가공식품,3.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0293,대리운전이용료,07 교통,개인서비스,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0294,자동차검사료,07 교통,가공식품,0.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0295,열차료,07 교통,가공식품,1.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0296,도시철도료,07 교통,공공서비스,2.2,False,event,True,True,EVENT,공공요금 이벤트/과거 CPI
+I0297,시내버스료,07 교통,공공서비스,6.8,False,event,True,True,EVENT,공공요금 이벤트/과거 CPI
+I0298,시외버스료,07 교통,공공서비스,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0299,택시료,07 교통,공공서비스,3.2,True,event,True,True,EVENT,공공요금 이벤트/과거 CPI
+I0300,국내항공료,07 교통,공공서비스,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0301,국제항공료,07 교통,공공서비스,2.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0302,여객선료,07 교통,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0303,이삿짐운송료,07 교통,개인서비스,1.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0304,택배이용료,07 교통,농산물,1.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0305,우편료,08 통신,공공서비스,0.1,False,event,True,True,EVENT,공공요금 이벤트/과거 CPI
+I0306,휴대전화기,08 통신,공업제품,10.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0307,유선전화료,08 통신,개인서비스,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0308,휴대전화료,08 통신,개인서비스,29.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0309,인터넷이용료,08 통신,개인서비스,5.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0310,휴대전화기수리비,08 통신,공업제품,0.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0311,TV,09 오락 및 문화,공업제품,1.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0312,영상음향기기,09 오락 및 문화,공업제품,0.9,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0313,컴퓨터,09 오락 및 문화,공업제품,3.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0314,컴퓨터수리비,09 오락 및 문화,공업제품,0.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0315,휴대용멀티미디어기기,09 오락 및 문화,공업제품,1.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0316,컴퓨터소모품,09 오락 및 문화,공업제품,0.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0317,저장장치,09 오락 및 문화,공업제품,0.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0318,악기,09 오락 및 문화,공업제품,0.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0319,헬스기구,09 오락 및 문화,공업제품,1.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0320,장난감,09 오락 및 문화,농산물,2.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0321,레저용품,09 오락 및 문화,공업제품,1.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0322,운동용품,09 오락 및 문화,공업제품,2.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0323,화초,09 오락 및 문화,공업제품,0.7,True,bridge_agri,True,False,PROXY,가락시장 농산물 브리지
+I0324,원예용품,09 오락 및 문화,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0325,반려동물용품,09 오락 및 문화,공업제품,3.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0326,반려동물관리비,09 오락 및 문화,개인서비스,2.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0327,수영장이용료,09 오락 및 문화,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0328,볼링장이용료,09 오락 및 문화,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0329,헬스클럽이용료,09 오락 및 문화,개인서비스,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0330,골프연습장이용료,09 오락 및 문화,개인서비스,2.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0331,골프장이용료,09 오락 및 문화,개인서비스,3.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0332,당구장이용료,09 오락 및 문화,개인서비스,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0333,노래방이용료,09 오락 및 문화,개인서비스,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0334,PC방이용료,09 오락 및 문화,개인서비스,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0335,놀이시설이용료,09 오락 및 문화,개인서비스,2.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0336,운동경기관람료,09 오락 및 문화,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0337,영화관람료,09 오락 및 문화,개인서비스,1.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0338,공연예술관람료,09 오락 및 문화,개인서비스,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0339,관람시설이용료,09 오락 및 문화,개인서비스,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0340,독서실비,09 오락 및 문화,개인서비스,0.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0341,문화강습료,09 오락 및 문화,개인서비스,0.9,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0342,온라인콘텐츠이용료,09 오락 및 문화,개인서비스,8.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0343,방송수신료,09 오락 및 문화,개인서비스,2.4,True,event,True,True,EVENT,공공요금 이벤트/과거 CPI
+I0344,사진서비스료,09 오락 및 문화,개인서비스,1.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0345,유아용학습교재,09 오락 및 문화,공업제품,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0346,초등학교학습서,09 오락 및 문화,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0347,중학교학습서,09 오락 및 문화,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0348,고등학교학습서,09 오락 및 문화,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0349,대학교재,09 오락 및 문화,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0350,서적,09 오락 및 문화,공업제품,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0351,신문,09 오락 및 문화,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0352,종이문구,09 오락 및 문화,공업제품,0.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0353,기타문구,09 오락 및 문화,공업제품,0.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0354,필기구,09 오락 및 문화,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0355,회화용구,09 오락 및 문화,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0356,국내단체여행비,09 오락 및 문화,개인서비스,2.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0357,해외단체여행비,09 오락 및 문화,개인서비스,5.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0358,유치원납입금,10 교육,공공서비스,1.8,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0359,전문대학납입금,10 교육,공공서비스,1.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0360,국공립대학교납입금,10 교육,공공서비스,1.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0361,사립대학교납입금,10 교육,공공서비스,8.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0362,국공립대학원납입금,10 교육,공공서비스,0.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0363,사립대학원납입금,10 교육,공공서비스,1.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0364,초등학생학원비,10 교육,개인서비스,7.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0365,중학생학원비,10 교육,개인서비스,13.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0366,고등학생학원비,10 교육,개인서비스,13.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0367,음악학원비,10 교육,개인서비스,3.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0368,미술학원비,10 교육,개인서비스,2.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0369,운동학원비,10 교육,개인서비스,5.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0370,전산학원비,10 교육,개인서비스,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0371,가정학습지,10 교육,개인서비스,3.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0372,이러닝이용료,10 교육,개인서비스,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0373,학교보충교육비,10 교육,개인서비스,1.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0374,기타학원비,10 교육,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0375,취업학원비,10 교육,개인서비스,2.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0376,외국어학원비,10 교육,개인서비스,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0377,운동강습료,10 교육,개인서비스,3.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0378,김치찌개백반,11 음식 및 숙박,외식,4.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0379,된장찌개백반,11 음식 및 숙박,외식,4.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0380,비빔밥,11 음식 및 숙박,외식,2.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0381,설렁탕,11 음식 및 숙박,외식,2.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0382,갈비탕,11 음식 및 숙박,외식,2.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0383,삼계탕,11 음식 및 숙박,외식,2.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0384,해물찜,11 음식 및 숙박,공업제품,4.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0385,해장국,11 음식 및 숙박,외식,5.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0386,불고기,11 음식 및 숙박,외식,1.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0387,쇠고기(외식),11 음식 및 숙박,외식,8.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0388,돼지갈비(외식),11 음식 및 숙박,외식,6.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0389,삼겹살(외식),11 음식 및 숙박,외식,7.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0390,오리고기(외식),11 음식 및 숙박,외식,1.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0391,냉면,11 음식 및 숙박,외식,2.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0392,칼국수,11 음식 및 숙박,외식,2.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0393,죽(외식),11 음식 및 숙박,외식,1.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0394,생선초밥,11 음식 및 숙박,공업제품,2.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0395,생선회(외식),11 음식 및 숙박,외식,10.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0396,자장면,11 음식 및 숙박,공업제품,2.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0397,짬뽕,11 음식 및 숙박,외식,2.4,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0398,탕수육,11 음식 및 숙박,외식,2.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0399,볶음밥,11 음식 및 숙박,외식,0.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0400,돈가스,11 음식 및 숙박,외식,2.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0401,스테이크,11 음식 및 숙박,공업제품,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0402,스파게티,11 음식 및 숙박,수산물,1.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0403,라면(외식),11 음식 및 숙박,외식,0.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0404,김밥,11 음식 및 숙박,외식,3.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0405,떡볶이,11 음식 및 숙박,공업제품,3.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0406,치킨,11 음식 및 숙박,외식,8.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0407,햄버거,11 음식 및 숙박,외식,4.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0408,피자,11 음식 및 숙박,외식,4.1,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0409,쌀국수,11 음식 및 숙박,농산물,0.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0410,커피(외식),11 음식 및 숙박,외식,8.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0411,기타음료(외식),11 음식 및 숙박,외식,0.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0412,소주(외식),11 음식 및 숙박,외식,2.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0413,맥주(외식),11 음식 및 숙박,외식,4.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0414,막걸리(외식),11 음식 및 숙박,외식,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0415,구내식당식사비,11 음식 및 숙박,외식,11.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0416,도시락,11 음식 및 숙박,공업제품,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0417,호텔숙박료,11 음식 및 숙박,개인서비스,2.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0418,여관숙박료,11 음식 및 숙박,개인서비스,1.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0419,콘도이용료,11 음식 및 숙박,개인서비스,0.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0420,학교기숙사비,11 음식 및 숙박,개인서비스,0.9,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0421,휴양시설이용료,11 음식 및 숙박,개인서비스,1.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0422,목욕료,12 기타 상품 및 서비스,개인서비스,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0423,찜질방이용료,12 기타 상품 및 서비스,개인서비스,0.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0424,이발료,12 기타 상품 및 서비스,개인서비스,0.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0425,미용료,12 기타 상품 및 서비스,개인서비스,7.3,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0426,뷰티미용료,12 기타 상품 및 서비스,개인서비스,2.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0427,면도기,12 기타 상품 및 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0428,헤어드라이어,12 기타 상품 및 서비스,공업제품,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0429,칫솔,12 기타 상품 및 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0430,치약,12 기타 상품 및 서비스,공업제품,0.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0431,비누,12 기타 상품 및 서비스,공업제품,0.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0432,샴푸,12 기타 상품 및 서비스,공업제품,1.0,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0433,바디워시,12 기타 상품 및 서비스,공업제품,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0434,화장지,12 기타 상품 및 서비스,공업제품,1.3,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0435,기초화장품,12 기타 상품 및 서비스,공업제품,4.5,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0436,기능성화장품,12 기타 상품 및 서비스,공업제품,3.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0437,색조화장품,12 기타 상품 및 서비스,공업제품,0.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0438,모발염색약,12 기타 상품 및 서비스,공업제품,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0439,구강세정제,12 기타 상품 및 서비스,공업제품,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0440,손목시계,12 기타 상품 및 서비스,공업제품,0.6,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0441,장신구,12 기타 상품 및 서비스,공업제품,1.0,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0442,가방,12 기타 상품 및 서비스,공업제품,2.7,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0443,핸드백,12 기타 상품 및 서비스,공업제품,1.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0444,우산,12 기타 상품 및 서비스,공업제품,0.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0445,유모차,12 기타 상품 및 서비스,가공식품,0.2,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0446,선글라스,12 기타 상품 및 서비스,공업제품,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0447,지갑,12 기타 상품 및 서비스,공업제품,0.5,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0448,산후조리원이용료,12 기타 상품 및 서비스,개인서비스,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0449,보육시설이용료,12 기타 상품 및 서비스,개인서비스,0.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0450,요양시설이용료,12 기타 상품 및 서비스,공공서비스,0.9,False,sar,True,True,MODEL,KOSIS 과거 CPI
+I0451,보험서비스료,12 기타 상품 및 서비스,개인서비스,8.6,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0452,자동차보험료,12 기타 상품 및 서비스,가공식품,3.7,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0453,금융수수료,12 기타 상품 및 서비스,개인서비스,0.2,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0454,부동산중개수수료,12 기타 상품 및 서비스,공공서비스,0.8,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0455,행정수수료,12 기타 상품 및 서비스,개인서비스,1.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0456,대입전형료,12 기타 상품 및 서비스,개인서비스,0.1,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0457,시험응시료,12 기타 상품 및 서비스,개인서비스,0.4,True,sar,True,True,MODEL,KOSIS 과거 CPI
+I0458,장례비,12 기타 상품 및 서비스,개인서비스,2.6,True,sar,True,True,MODEL,KOSIS 과거 CPI

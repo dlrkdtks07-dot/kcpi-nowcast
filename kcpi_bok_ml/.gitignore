@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+out/*.csv
+out/*.log
+out/logs/
+cache/macro_*.csv
+cache/kosis_cpi_long.csv
+
+models/*.joblib
