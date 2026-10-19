@@ -461,6 +461,43 @@ def card_track_record() -> str:
               f'계산 {esc(tr["built"])} · 다음 공표 때 자동 갱신.</p>')
 
 
+# ------------------------------------------------------------ 전월비 시나리오표
+def card_scenario(nc: dict | None) -> str:
+    try:
+        import scenario_table
+        sc = scenario_table.build()
+    except Exception as e:                              # noqa: BLE001
+        return f'<p class="muted">시나리오표 계산 실패 — {esc(type(e).__name__)}: {esc(str(e)[:120])}</p>'
+    cols = sc["scen"]
+
+    def one(o: dict) -> str:
+        th = ("<tr><th>월</th>" + "".join(f"<th>{esc(c)}%</th>" for c in cols)
+              + "<th>평년</th></tr>")
+        tb = ""
+        for r in o["rows"]:
+            cls = ' class="sc-last"' if r["month"] == o["last"] else (
+                ' class="sc-act"' if r["kind"] == "실적" else "")
+            m = r["month"]
+            lab = f"{m[2:4]}.{int(m[5:])}월"
+            pm = (f'<div class="sc-n">{r["평년_mom"]:+.2f}</div>'
+                  if r.get("평년_mom") is not None and r["평년_mom"] == r["평년_mom"] else "")
+            tb += (f"<tr{cls}><td>{lab}</td>"
+                   + "".join(f"<td>{r[c]:.2f}</td>" for c in cols)
+                   + f"<td>{r['평년']:.2f}{pm}</td></tr>")
+        return (f'<div><div class="trh">{esc(o["label"])} · 실적 {esc(o["last"])}까지</div>'
+                f'<div class="scroll"><table class="tbl sc">'
+                f'<thead>{th}</thead><tbody>{tb}</tbody></table></div></div>')
+
+    hint = ""
+    if nc and (nc.get("평균") or {}).get("MoM") is not None:
+        hint = (f' 이번 달({esc(nc.get("예측월", ""))}) 모형 전월비 예측은 '
+                f'<b>{float(nc["평균"]["MoM"]):+.2f}%</b>.')
+    return (f'<div class="scgrid">{one(sc["headline"])}{one(sc["core"])}</div>'
+            f'<p class="note">열 = 다음 달부터 매달 같은 전월비가 이어질 때의 전년동월비(%). '
+            f'평년 = 직전 5년 같은 달 전월비 중앙값을 매달 적용(작은 숫자가 그 달 전월비).'
+            f'{hint} 색칠한 줄이 최신 공표월. CSV: <code>out\\scenario_YYYYMM.csv</code></p>')
+
+
 # ------------------------------------------------------------------ 조립
 def build(months: int = 32) -> pathlib.Path:
     cpi = pd.read_csv(ROOT / "cache" / "kosis_cpi.csv",
@@ -630,6 +667,7 @@ def build(months: int = 32) -> pathlib.Path:
         c2=chart_item_mom(cpi, asg),
         track=track,
         trec=card_track_record(),
+        scen=card_scenario(nc),
         mtab=mtab or '<p class="muted">예측 결과 없음.</p>',
         thead=thead, tbody=tbody,
         last_act=f"{last_act:%Y-%m}", fmonth=esc(fmonth), gen=esc(gen),
@@ -704,6 +742,12 @@ h1{{font-size:20px;margin:0 0 2px;letter-spacing:-.01em}}
 .lg i.ln.pred{{border-top:2px dashed var(--fc)}}
 .trsum{{font-size:12.5px;margin:0 0 8px;color:var(--ink2)}}
 .trh{{font-size:11.5px;color:var(--muted);margin:6px 0 4px;font-weight:550}}
+.scgrid{{display:grid;grid-template-columns:1fr 1fr;gap:18px}}
+@media(max-width:760px){{.scgrid{{grid-template-columns:1fr}}}}
+.tbl.sc td,.tbl.sc th{{padding:4px 6px}}
+.tbl.sc tr.sc-act td{{color:var(--muted)}}
+.tbl.sc tr.sc-last td{{background:var(--warnbg);color:var(--ink);font-weight:600}}
+.sc-n{{font-size:10px;color:var(--muted);font-weight:400}}
 .trdet{{display:grid;grid-template-columns:1fr 1.4fr;gap:16px;margin:6px 0 10px}}
 @media(max-width:760px){{.trdet{{grid-template-columns:1fr}}}}
 .scroll{{overflow-x:auto}}
@@ -745,6 +789,13 @@ code{{background:var(--grid);padding:1px 5px;border-radius:3px;font-size:11.5px}
   <p class="note">공표된 달마다 예측이 얼마나 맞았는지, 어느 성질·품목에서 빗나갔는지.
    그래프 위에 마우스를 올리면 그 달 성질별 괴리가 나온다.</p>
   {trec}
+</div>
+
+<div class="card">
+  <h2>전월비 시나리오 — 앞으로 매달 전월비가 x%면 전년동월비는?</h2>
+  <p class="note">최신 공표 지수에서 출발해 남은 달의 전년동월비 경로를 계산. 기저효과로 같은 전월비라도
+   달마다 전년동월비가 크게 달라지는 것을 한눈에 본다.</p>
+  {scen}
 </div>
 
 <div class="card">

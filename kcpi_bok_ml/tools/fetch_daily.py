@@ -36,7 +36,8 @@ CACHE = ROOT / "cache"
 # 뒤처진다. 9월 1일 기준 최신 CPI 는 7월분(2026-07-01 라벨)이고 8월분은
 # 9월 2일에야 공표된다. 이걸 감안하지 않으면 경고가 매일 떠서 무뎌진다.
 MAX_AGE = {"kosis_cpi.csv": 70, "opinet_daily.csv": 10,
-           "rates.csv": 10, "garak_hist.csv": 25, "fx_daily.csv": 10}
+           "rates.csv": 10, "garak_hist.csv": 25, "fx_daily.csv": 10,
+           "core_official.csv": 70}
 
 ECOS = "https://ecos.bok.or.kr/api"
 RATE_TABLE = "817Y002"                     # 시장금리(일별)
@@ -215,6 +216,51 @@ def fetch_rates(start: str = RATES_START, end: str | None = None) -> pd.Series:
     return new.iloc[:, 0]
 
 
+# 공표 근원물가 (2026-10-19). 시나리오표(tools/scenario_table.py)가 공표 근원과
+# 같은 수준으로 계산하도록 ECOS 소비자물가 표에서 특수분류 지수를 받는다.
+# 항목코드는 추정하지 않고 이름으로 찾는다(CLAUDE.md '수집 계열을 병합할 때').
+CORE_TABLES = ("901Y009", "901Y010")
+CORE_NAMES = {"식료품및에너지제외": "food_energy_ex", "농산물및석유류제외": "agri_oil_ex"}
+
+
+def fetch_core_official(start: str = "200501") -> pd.DataFrame:
+    """ECOS 공표 근원지수 2종(월) -> cache/core_official.csv."""
+    from bokml.collect.kosis_live import _env, _get, ensure_writable
+    key = _env("ECOS_KEY")
+    if not key:
+        raise RuntimeError("ECOS_KEY 없음 (.env)")
+    end = pd.Timestamp.today().strftime("%Y%m")
+    found: dict[str, pd.Series] = {}
+    for tbl in CORE_TABLES:
+        js = _get(f"{ECOS}/StatisticItemList/{key}/json/kr/1/2000/{tbl}", {}).json()
+        items = (js.get("StatisticItemList", {}) or {}).get("row", []) if isinstance(js, dict) else []
+        for it in items:
+            nm = str(it.get("ITEM_NAME", "")).replace(" ", "").replace("·", "")
+            col = next((v for k, v in CORE_NAMES.items() if k in nm), None)
+            if col is None or col in found or str(it.get("CYCLE", "M")) not in ("M", ""):
+                continue
+            r = _get(f"{ECOS}/StatisticSearch/{key}/json/kr/1/10000/{tbl}/M/"
+                     f"{start}/{end}/{it['ITEM_CODE']}", {}).json()
+            rows = (r.get("StatisticSearch", {}) or {}).get("row", []) if isinstance(r, dict) else []
+            s = pd.Series({pd.to_datetime(x["TIME"], format="%Y%m"): float(x["DATA_VALUE"])
+                           for x in rows if x.get("DATA_VALUE") not in (None, "")}).sort_index()
+            if len(s) > 24:
+                found[col] = s
+                print(f"  [근원] {tbl} {it['ITEM_CODE']} {it.get('ITEM_NAME')}: "
+                      f"{s.index.min():%Y-%m}~{s.index.max():%Y-%m}")
+        if len(found) == len(CORE_NAMES):
+            break
+    if not found:
+        raise RuntimeError(f"ECOS {CORE_TABLES} 에서 근원지수 항목을 못 찾았다 — "
+                           "python tools/discover.py 로 표 확인")
+    df = pd.DataFrame(found)
+    df.index.name = "date"
+    f = CACHE / "core_official.csv"
+    ensure_writable(f)
+    df.to_csv(f, encoding="utf-8")
+    return df
+
+
 # ------------------------------------------------------------------ 실행
 JOBS = {
     "cpi":   ("kosis_cpi.csv",    "KOSIS 품목별 CPI"),
@@ -222,6 +268,7 @@ JOBS = {
     "rates": ("rates.csv",        "ECOS 국고채 금리"),
     "agri":  ("garak_hist.csv",   "가락시장 농산물"),
     "fx":    ("fx_daily.csv",     "ECOS 환율(일별 7종)"),
+    "core":  ("core_official.csv", "ECOS 공표 근원지수"),
 }
 
 
@@ -258,6 +305,8 @@ def run_job(name: str, cpi_start: str = "201501",
             print(f"[가락 최근치] 실패 — {type(e).__name__}: {e}")
     elif name == "fx":
         fetch_fx()
+    elif name == "core":
+        fetch_core_official()
 
 
 def main() -> int:

@@ -171,6 +171,7 @@ python tools/error_trace.py [--day 15]   # 괴리 역추적 -> out/research/erro
 python tools/release_review.py [--month YYYY-MM]  # 공표 리뷰 -> out/review/
 python tools/kamis_coverage.py [--all]   # KAMIS 매핑 점검 -> out/diag/
 python tools/track_record.py [--force]   # 이전 달 예측 성과 (대시보드 카드) -> out/track_record.json
+python tools/scenario_table.py           # 전월비 시나리오별 전년동월비 경로 (헤드라인·근원) -> out/scenario_*.csv
 
 # 연구 ML
 python cli.py train
@@ -178,6 +179,9 @@ python cli.py nowcast --engine ml
 python cli.py backtest --engine ml --level l5 --start 2023-01-01 --reselect 12 --refit 3
 python cli.py compare --levels l1,l3,l5,l6
 ```
+
+공표 근원지수는 `fetch_daily.py` 의 `core` 작업이 ECOS 901Y009/901Y010 에서 **이름으로** 찾아 `cache/core_official.csv` 에 받는다
+(없으면 시나리오표는 재구성 근원으로 대신하고 표 제목에 그렇게 적는다).
 
 운영은 `KCPI.bat` 하나로 한다. **메뉴는 3개로 유지 — 늘리지 말 것** — 공표월 감지·재계산 판단은 각 도구가 스스로 한다 (단계별 종료코드는 `out/logs/kcpi_runs.log`). 수집 단계는 `fetch_daily.py`(KOSIS CPI·오피넷·금리·환율·가락)
 → `fetch_kamis.py`(최근 14일) → `fetch_garak_items.py --years 1`. 가끔:
