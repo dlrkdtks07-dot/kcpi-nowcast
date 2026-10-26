@@ -41,10 +41,10 @@ def load_series() -> tuple[pd.Series, pd.Series, str]:
     if f.exists():
         c = pd.read_csv(f, index_col=0, parse_dates=True, encoding="utf-8")
         if "food_energy_ex" in c and c["food_energy_ex"].notna().sum() > 24:
-            return head, c["food_energy_ex"].astype(float).dropna(), "공표 근원(식료품·에너지 제외)"
+            return head, c["food_energy_ex"].astype(float).dropna(), "근원"
     from bokml import hierarchy, report
     asg = hierarchy.assign(pd.read_csv(ROOT / "config" / "items.csv", encoding="utf-8"))
-    return head, report.core_index(cpi, asg).dropna(), "재구성 근원(식료품·에너지 제외)"
+    return head, report.core_index(cpi, asg).dropna(), "근원 (재구성)"
 
 
 def path_table(idx: pd.Series, scen=SCEN) -> pd.DataFrame:
@@ -77,7 +77,7 @@ def path_table(idx: pd.Series, scen=SCEN) -> pd.DataFrame:
 def build(scen=SCEN) -> dict:
     head, core, core_label = load_series()
     out = {}
-    for key, s, lab in (("headline", head, "헤드라인 (공표 총지수)"), ("core", core, core_label)):
+    for key, s, lab in (("headline", head, "헤드라인"), ("core", core, core_label)):
         t = path_table(s, scen)
         out[key] = dict(label=lab, last=f"{s.index.max():%Y-%m}",
                         rows=[{k: (f"{v:%Y-%m}" if k == "month" else

@@ -586,7 +586,7 @@ def card_scenario(nc: dict | None) -> str:
     return (f'<div class="scgrid">{one(sc["headline"])}{one(sc["core"])}</div>'
             f'<p class="note">열 = 다음 달부터 매달 같은 전월비가 이어질 때의 전년동월비(%). '
             f'평년 = 직전 5년 같은 달 전월비 중앙값을 매달 적용(작은 숫자가 그 달 전월비).'
-            f'{hint} 노란 줄이 최신 공표월(그 위는 실적, 아래가 시나리오). '
+            f'{hint} 노란 줄이 최신 실적월(그 위는 실적, 아래가 시나리오). '
             f'엑셀: <code>out\\scenario_YYYYMM.xlsx</code> · CSV: <code>out\\scenario_YYYYMM.csv</code></p>')
 
 
@@ -907,7 +907,7 @@ code{{background:var(--grid);padding:1px 5px;border-radius:3px;font-size:11.5px}
 
 <div class="card">
   <h2>전월비 시나리오 — 앞으로 매달 전월비가 x%면 전년동월비는?</h2>
-  <p class="note">최신 공표 지수에서 출발해 남은 달의 전년동월비 경로를 계산. 기저효과로 같은 전월비라도
+  <p class="note">최신 실적 지수에서 출발해 남은 달의 전년동월비 경로를 계산. 기저효과로 같은 전월비라도
    달마다 전년동월비가 크게 달라지는 것을 한눈에 본다.</p>
   {scen}
 </div>
