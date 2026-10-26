@@ -171,7 +171,8 @@ python tools/error_trace.py [--day 15]   # 괴리 역추적 -> out/research/erro
 python tools/release_review.py [--month YYYY-MM]  # 공표 리뷰 -> out/review/
 python tools/kamis_coverage.py [--all]   # KAMIS 매핑 점검 -> out/diag/
 python tools/track_record.py [--force]   # 이전 달 예측 성과 (대시보드 카드) -> out/track_record.json
-python tools/scenario_table.py           # 전월비 시나리오별 전년동월비 경로 (헤드라인·근원) -> out/scenario_*.csv
+python tools/scenario_table.py           # 전월비 시나리오별 전년동월비 경로 (헤드라인·근원) -> out/scenario_*.csv/.xlsx
+python tools/forecast_changes.py         # 이번 달 예측이 실행마다 왜 바뀌었나 (성질별 기여 + 드라이버 변화)
 
 # 연구 ML
 python cli.py train

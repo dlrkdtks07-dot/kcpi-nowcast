@@ -48,7 +48,7 @@ kcpi_bok_ml/
     fetch_daily.py fetch_kamis.py fetch_garak_items.py   매일 수집
     fetch_fred.py fetch_weather.py fetch_macro.py discover.py probe_cpi_history.py
     extend_cpi_history.py build_group_events.py           가끔 / 연구용 수집
-    release_review.py track_record.py error_trace.py error_trace_page.py eval_kamis.py kamis_coverage.py
+    release_review.py track_record.py forecast_changes.py scenario_table.py error_trace.py error_trace_page.py eval_kamis.py kamis_coverage.py
     make_dashboard.py
   config/               items.csv · tariff_events.csv(고시) · holidays.csv · public_holidays.csv ·
                         garak_map.csv · consensus.csv · events*.csv

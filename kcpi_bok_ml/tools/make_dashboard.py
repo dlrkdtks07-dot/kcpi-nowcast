@@ -461,6 +461,91 @@ def card_track_record() -> str:
               f'계산 {esc(tr["built"])} · 다음 공표 때 자동 갱신.</p>')
 
 
+# ------------------------------------------------------------ 예측 변동 요인
+def card_changes(fmonth: str) -> str:
+    """같은 예측월의 실행 스냅샷을 이어 '왜 바뀌었나'를 성질별로 보여준다 (2026-10-26)."""
+    try:
+        import forecast_changes as fc
+        r = fc.build(fmonth)
+    except Exception as e:                              # noqa: BLE001
+        return f'<p class="muted">변동 요인 계산 실패 — {esc(type(e).__name__)}: {esc(str(e)[:120])}</p>'
+    runs = r["runs"]
+    if len(runs) < 2:
+        return ('<p class="muted">이번 달 실행이 아직 1회 이하라 비교할 대상이 없다. '
+                '내일 다시 돌리면 무엇이 바뀌었는지 여기에 나온다.</p>')
+
+    def d8(x: str) -> str:
+        x = x.replace("-", "")
+        return f"{int(x[4:6])}/{int(x[6:8])}"
+
+    def cls(v: float) -> str:
+        return "up" if v > 0.0005 else ("down" if v < -0.0005 else "")
+
+    first, last = runs[0], runs[-1]
+    sf, lt = r["since_first"], r["last"]
+    top = sf["rows"][0] if sf["rows"] else None
+    share = (f' 그중 <b>{esc(top["nature"])} {top["dyoy"]:+.3f}%p</b>'
+             f'({abs(top["dyoy"]) / max(abs(sf["total"]), 1e-9) * 100:.0f}%)가 가장 크다.'
+             if top and abs(sf["total"]) >= 0.0005 else "")
+    head = (f'<p class="trsum">이번 달 첫 실행 <b>{d8(first["date"])}</b> {first["yoy"]:.2f}% → '
+            f'최신 <b>{d8(last["date"])}</b> {last["yoy"]:.2f}% : '
+            f'<b class="{cls(sf["total"])}">{sf["total"]:+.3f}%p</b>.{share} '
+            f'직전 실행({d8(lt["prev"])}) 대비는 <b class="{cls(lt["total"])}">{lt["total"]:+.3f}%p</b>.</p>')
+
+    # 첫 실행 대비 성질별 막대 (가로 막대, HTML)
+    rows = sf["rows"] + ([dict(nature="기타·반올림", dyoy=sf["rest"], why="")]
+                         if abs(sf["rest"]) >= 0.0005 else [])
+    mx = max([abs(x["dyoy"]) for x in rows] + [0.005])
+    bars = ""
+    for x in rows:
+        w = abs(x["dyoy"]) / mx * 50
+        side = (f'left:50%;width:{w:.1f}%' if x["dyoy"] >= 0 else f'left:{50 - w:.1f}%;width:{w:.1f}%')
+        col = "var(--up)" if x["dyoy"] >= 0 else "var(--down)"
+        bars += (f'<div class="chg"><div class="chg-n">{esc(x["nature"])}</div>'
+                 f'<div class="chg-b"><i class="chg-0"></i><i style="{side};background:{col}"></i></div>'
+                 f'<div class="chg-v {cls(x["dyoy"])}">{x["dyoy"]:+.3f}</div>'
+                 f'<div class="chg-w">{esc(x["why"]) or "&nbsp;"}</div></div>')
+    if not bars:
+        bars = '<p class="muted">성질별로 0.001%p 넘게 바뀐 곳이 없다.</p>'
+
+    # 실행별 기록
+    trs = []
+    prev_core = None
+    for i, rr in enumerate(runs):
+        core = rr.get("core")
+        dcore = (f"{core - prev_core:+.3f}" if core is not None and prev_core is not None
+                 and abs(core - prev_core) >= 0.0005 else ("·" if i else ""))
+        if i == 0:
+            trs.append(f'<tr><td>{d8(rr["date"])}</td><td>{rr.get("day") or ""}</td>'
+                   f'<td>{rr["yoy"]:.2f}</td><td></td>'
+                   f'<td>{"" if core is None else f"{core:.2f}"}</td><td></td>'
+                   f'<td class="l muted">이번 달 첫 실행</td></tr>')
+        else:
+            s = r["steps"][i - 1]
+            t = s["rows"][0] if s["rows"] else None
+            why = (f'<b>{esc(t["nature"])} {t["dyoy"]:+.3f}</b> — {esc(t["why"]) or "-"}' if t
+                   else '<span class="muted">변화 없음</span>')
+            if len(s["rows"]) > 1:
+                t2 = s["rows"][1]
+                why += f'<br><span class="muted">{esc(t2["nature"])} {t2["dyoy"]:+.3f}</span>'
+            if s["notes"]:
+                why += f'<br><span class="muted">{esc(" · ".join(s["notes"]))}</span>'
+            trs.append(f'<tr><td>{d8(rr["date"])}</td><td>{rr.get("day") or ""}</td>'
+                   f'<td>{rr["yoy"]:.2f}</td><td class="{cls(s["total"])}">{s["total"]:+.3f}</td>'
+                   f'<td>{"" if core is None else f"{core:.2f}"}</td><td>{dcore}</td>'
+                   f'<td class="l">{why}</td></tr>')
+        prev_core = core if core is not None else prev_core
+    log = ('<div class="scroll"><table class="tbl chgt"><thead><tr><th>실행일</th><th>조사일</th>'
+           '<th>헤드라인</th><th>전회 대비</th><th>근원</th><th>전회 대비</th>'
+           '<th class="l">가장 크게 움직인 성질 — 드라이버 변화</th></tr></thead>'
+           f'<tbody>{"".join(reversed(trs))}</tbody></table></div>')
+
+    return (head
+            + f'<div class="trh">첫 실행({d8(first["date"])}) 대비 성질별 기여 변화 (전년동월비 %p) · 왜 바뀌었나</div>'
+            + bars
+            + '<div class="trh" style="margin-top:14px">실행별 기록 (최신이 위)</div>' + log)
+
+
 # ------------------------------------------------------------ 전월비 시나리오표
 def card_scenario(nc: dict | None) -> str:
     try:
@@ -470,21 +555,27 @@ def card_scenario(nc: dict | None) -> str:
         return f'<p class="muted">시나리오표 계산 실패 — {esc(type(e).__name__)}: {esc(str(e)[:120])}</p>'
     cols = sc["scen"]
 
+    def lab(m: str, first: bool) -> str:
+        y, mm = int(m[2:4]), int(m[5:7])
+        return f"{y}.{mm}월" if (first or mm == 1) else f"{mm}월"
+
+    def pct(v) -> str:
+        return "" if v is None or v != v else f"{v:.2f}%"
+
     def one(o: dict) -> str:
-        th = ("<tr><th>월</th>" + "".join(f"<th>{esc(c)}%</th>" for c in cols)
+        th = ('<tr class="sc-h"><th>mom</th>'
+              + "".join(f"<th>{float(c):.2f}%</th>" for c in cols)
               + "<th>평년</th></tr>")
         tb = ""
-        for r in o["rows"]:
+        for i, r in enumerate(o["rows"]):
             cls = ' class="sc-last"' if r["month"] == o["last"] else (
                 ' class="sc-act"' if r["kind"] == "실적" else "")
-            m = r["month"]
-            lab = f"{m[2:4]}.{int(m[5:])}월"
             pm = (f'<div class="sc-n">{r["평년_mom"]:+.2f}</div>'
                   if r.get("평년_mom") is not None and r["평년_mom"] == r["평년_mom"] else "")
-            tb += (f"<tr{cls}><td>{lab}</td>"
-                   + "".join(f"<td>{r[c]:.2f}</td>" for c in cols)
-                   + f"<td>{r['평년']:.2f}{pm}</td></tr>")
-        return (f'<div><div class="trh">{esc(o["label"])} · 실적 {esc(o["last"])}까지</div>'
+            tb += (f"<tr{cls}><td>{lab(r['month'], i == 0)}</td>"
+                   + "".join(f"<td>{pct(r[c])}</td>" for c in cols)
+                   + f"<td>{pct(r['평년'])}{pm}</td></tr>")
+        return (f'<div><div class="sc-t">{esc(o["label"])}</div>'
                 f'<div class="scroll"><table class="tbl sc">'
                 f'<thead>{th}</thead><tbody>{tb}</tbody></table></div></div>')
 
@@ -495,7 +586,8 @@ def card_scenario(nc: dict | None) -> str:
     return (f'<div class="scgrid">{one(sc["headline"])}{one(sc["core"])}</div>'
             f'<p class="note">열 = 다음 달부터 매달 같은 전월비가 이어질 때의 전년동월비(%). '
             f'평년 = 직전 5년 같은 달 전월비 중앙값을 매달 적용(작은 숫자가 그 달 전월비).'
-            f'{hint} 색칠한 줄이 최신 공표월. CSV: <code>out\\scenario_YYYYMM.csv</code></p>')
+            f'{hint} 노란 줄이 최신 공표월(그 위는 실적, 아래가 시나리오). '
+            f'엑셀: <code>out\\scenario_YYYYMM.xlsx</code> · CSV: <code>out\\scenario_YYYYMM.csv</code></p>')
 
 
 # ------------------------------------------------------------------ 조립
@@ -666,6 +758,7 @@ def build(months: int = 32) -> pathlib.Path:
         c1=chart_contrib(dec, core_yoy, fc_row, months),
         c2=chart_item_mom(cpi, asg),
         track=track,
+        chg=card_changes(fmonth) if fmonth != "–" else '',
         trec=card_track_record(),
         scen=card_scenario(nc),
         mtab=mtab or '<p class="muted">예측 결과 없음.</p>',
@@ -748,8 +841,21 @@ h1{{font-size:20px;margin:0 0 2px;letter-spacing:-.01em}}
 .tbl.sc tr.sc-act td{{color:var(--muted)}}
 .tbl.sc tr.sc-last td{{background:var(--warnbg);color:var(--ink);font-weight:600}}
 .sc-n{{font-size:10px;color:var(--muted);font-weight:400}}
+.tbl.sc{{font-variant-numeric:tabular-nums}}
+.tbl.sc thead tr.sc-h th{{background:var(--grid);color:var(--ink);font-weight:650;text-align:center}}
+.tbl.sc td{{text-align:center}} .tbl.sc td:first-child{{text-align:left;font-weight:600}}
+.sc-t{{font-size:13px;font-weight:650;margin:2px 0 6px}}
 .trdet{{display:grid;grid-template-columns:1fr 1.4fr;gap:16px;margin:6px 0 10px}}
 @media(max-width:760px){{.trdet{{grid-template-columns:1fr}}}}
+.chg{{display:grid;grid-template-columns:90px 1fr 62px 2.2fr;gap:10px;align-items:center;
+ font-size:12px;padding:4px 0;border-bottom:1px solid var(--line)}}
+@media(max-width:760px){{.chg{{grid-template-columns:76px 1fr 56px}}.chg-w{{grid-column:1/-1}}}}
+.chg-n{{font-weight:600}} .chg-v{{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}}
+.chg-b{{position:relative;height:12px}}
+.chg-b i{{position:absolute;top:0;height:12px;border-radius:2px}}
+.chg-b i.chg-0{{left:50%;width:1px;background:var(--muted);top:-2px;height:16px}}
+.chg-w{{color:var(--ink2);font-size:11.5px}}
+.tbl.chgt td{{vertical-align:top}}
 .scroll{{overflow-x:auto}}
 .warn{{background:var(--warnbg);border-left:3px solid var(--warnln);
  padding:9px 12px;border-radius:0 6px 6px 0;font-size:12.5px;margin-bottom:12px}}
@@ -782,6 +888,14 @@ code{{background:var(--grid);padding:1px 5px;border-radius:3px;font-size:11.5px}
    드라이버가 며칠치뿐이라 거칠고, 월말로 갈수록 유가·환율·농산물 정보가
    쌓여 수렴한다. <b>이 카드만 매일 바뀐다.</b></p>
   {track}
+</div>
+
+<div class="card">
+  <h2>예측 변동 요인 — 이번 달 예측이 왜 바뀌었나</h2>
+  <p class="note">매일 남는 실행 스냅샷을 비교해 헤드라인 변화를 성질별 기여로 나눴다.
+   오른쪽 글은 그 성질이 쓰는 일별 가격(가락·KAMIS·오피넷)의 이번 달 변화율이 어떻게 바뀌었는지다.
+   빨강 = 예측을 올림, 파랑 = 내림.</p>
+  {chg}
 </div>
 
 <div class="card">

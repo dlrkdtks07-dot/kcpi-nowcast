@@ -11,7 +11,8 @@
 열: 전월비 시나리오 SCEN + '평년' (직전 5년 같은 달 전월비 중앙값을 매달 적용)
 
     python tools/scenario_table.py [--scen -0.2,0,0.2,0.3,0.4,0.6]
-    -> out/scenario_YYYYMM.csv, out/scenario_latest.json (대시보드 카드)
+    -> out/scenario_YYYYMM.csv, out/scenario_YYYYMM.xlsx (openpyxl 있을 때, 사진 양식),
+       out/scenario_latest.json (대시보드 카드)
 """
 from __future__ import annotations
 
@@ -94,7 +95,64 @@ def build(scen=SCEN) -> dict:
             flat.append(dict(series=key, **r))
     last = out["headline"]["last"].replace("-", "")
     pd.DataFrame(flat).to_csv(OUT / f"scenario_{last}.csv", index=False, encoding="utf-8-sig")
+    try:
+        write_xlsx(out, OUT / f"scenario_{last}.xlsx")
+    except ImportError:
+        pass                                            # openpyxl 없으면 CSV 만
+    except PermissionError:
+        print(f"  ! scenario_{last}.xlsx 를 엑셀이 열고 있어 덮어쓰지 못했다")
     return out
+
+
+def _mlabel(m: str, first: bool) -> str:
+    y, mm = int(m[2:4]), int(m[5:7])
+    return f"{y}.{mm}월" if (first or mm == 1) else f"{mm}월"
+
+
+def write_xlsx(out: dict, path: pathlib.Path) -> None:
+    """헤드라인·근원 표를 나란히 (mom 헤더줄, % 서식, 최신 공표월 노란색)."""
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "전월비 시나리오"
+    yel = PatternFill("solid", fgColor="FFFF00")
+    hdr = PatternFill("solid", fgColor="D9D9D9")
+    thin = Side(style="thin", color="999999")
+    box = Border(left=thin, right=thin, top=thin, bottom=thin)
+    ctr = Alignment(horizontal="center", vertical="center")
+    cols = out["scen"]
+    width = len(cols) + 2                                # 월 + 시나리오 + 평년
+    for b, key in enumerate(("headline", "core")):
+        o = out[key]
+        c0 = 1 + b * (width + 1)
+        ws.cell(1, c0, o["label"]).font = Font(bold=True, size=12)
+        ws.cell(2, c0, f"실적 {o['last']}까지 · 생성 {out['built']}").font = Font(size=9, color="777777")
+        ws.cell(3, c0, "mom")
+        for j, c in enumerate(cols, start=1):
+            ws.cell(3, c0 + j, float(c) / 100).number_format = "0.00%"
+        ws.cell(3, c0 + len(cols) + 1, "평년")
+        for j in range(width):
+            x = ws.cell(3, c0 + j)
+            x.fill, x.font, x.border, x.alignment = hdr, Font(bold=True), box, ctr
+        for i, r in enumerate(o["rows"]):
+            rr = 4 + i
+            ws.cell(rr, c0, _mlabel(r["month"], i == 0))
+            for j, c in enumerate(cols + ["평년"], start=1):
+                v = r.get(c)
+                x = ws.cell(rr, c0 + j, None if v is None else v / 100)
+                x.number_format = "0.00%"
+            for j in range(width):
+                x = ws.cell(rr, c0 + j)
+                x.border, x.alignment = box, ctr
+                if r["month"] == o["last"]:
+                    x.fill = yel
+        ws.column_dimensions[ws.cell(3, c0).column_letter].width = 9
+        for j in range(1, width):
+            ws.column_dimensions[ws.cell(3, c0 + j).column_letter].width = 8.5
+    ws.freeze_panes = "A4"
+    wb.save(path)
 
 
 def main() -> int:
@@ -110,7 +168,7 @@ def main() -> int:
             mark = "*" if r["month"] == o["last"] else " "
             print(f" {mark}{r['month']}  " + "  ".join(f"{r[c]:6.2f}" for c in out["scen"])
                   + f"  {r['평년']:6.2f}")
-    print("\n-> out/scenario_latest.json")
+    print("\n-> out/scenario_latest.json · scenario_YYYYMM.csv/.xlsx")
     return 0
 
 
