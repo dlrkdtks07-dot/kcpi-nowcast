@@ -68,8 +68,9 @@ docs/             REPORT · SPEC · USAGE · CHANGELOG
   `** 낡은 드라이버` 로 뜨면 수집부터 고칠 것.
 - 오피넷 API 는 최근 7일뿐 — **daily 를 7일 넘게 거르면 구멍이 난다**. 과거는 웹 CSV
   (`cache/opinet_hist*.csv`) + `KCPI.bat setup`([3]) 으로만 메운다.
-- 가락 합성(`garak_hist.csv`)은 `--force` 때만 재구축되고, 그 뒤는 최근 10일
-  (`garak_daily_v2.csv`, 누적)을 접합한다. 가락 품목별(`garak_items.csv`)은
+- 가락 합성(`garak_hist.csv`)은 `--force` 때만 재구축(품목 구성이 바뀌므로 자동 금지).
+  평소에는 `fetch_daily` 가 최근치(`garak_daily_v2.csv`, 누적)를 수준 맞춰 **파일 뒤에 이어 붙인다**
+  (`extend_garak_hist`, 2026-10-28 — 엔진 접합값과 동일). 공백이 14일을 넘으면 붙이지 않고 경고. 가락 품목별(`garak_items.csv`)은
   `fetch_garak_items.py --years 1` 로 매일 증분.
 
 ### 라우팅 시점 규율 — 어기면 백테스트가 조용히 좋아진다

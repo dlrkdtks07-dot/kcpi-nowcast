@@ -36,7 +36,7 @@ CACHE = ROOT / "cache"
 # 뒤처진다. 9월 1일 기준 최신 CPI 는 7월분(2026-07-01 라벨)이고 8월분은
 # 9월 2일에야 공표된다. 이걸 감안하지 않으면 경고가 매일 떠서 무뎌진다.
 MAX_AGE = {"kosis_cpi.csv": 70, "opinet_daily.csv": 10,
-           "rates.csv": 10, "garak_hist.csv": 25, "fx_daily.csv": 10,
+           "rates.csv": 10, "garak_hist.csv": 10, "fx_daily.csv": 10,
            "core_official.csv": 70}
 
 ECOS = "https://ecos.bok.or.kr/api"
@@ -283,6 +283,43 @@ def _last_obs(p: pathlib.Path) -> pd.Timestamp | None:
         return None
 
 
+def extend_garak_hist(verbose: bool = True) -> int:
+    """garak_hist.csv 뒤에 최근치(garak_daily_v2.csv)를 이어 붙여 저장한다 (2026-10-28).
+
+    히스토리 재구축(data53, `--force`)은 품목 구성·기준이 통째로 바뀌므로 자동으로 하지 않는다.
+    대신 엔진(`routed/data.load_daily`)이 메모리에서 하던 접합을 파일에 남긴다 — 값은 엔진이
+    쓰던 것과 똑같다. 겹치는 날이 있으면 마지막 겹친 날 수준에 맞추고, 없으면(공백 14일 이내)
+    히스토리 마지막 값에 첫 최근치를 잇는다. 새로 붙인 행 수를 돌려준다.
+    """
+    from bokml.collect import kosis_live as L
+    fh, fr = CACHE / "garak_hist.csv", CACHE / "garak_daily_v2.csv"
+    if not fh.exists() or not fr.exists():
+        return 0
+    h = pd.read_csv(fh, index_col=0, parse_dates=True, encoding="utf-8").iloc[:, 0].dropna()
+    r = pd.read_csv(fr, index_col=0, parse_dates=True, encoding="utf-8").iloc[:, 0].dropna()
+    h, r = h.groupby(h.index).last().sort_index(), r.groupby(r.index).last().sort_index()
+    new = r[r.index > h.index.max()]
+    if not len(new):
+        return 0
+    ov = h.index.intersection(r.index)
+    if len(ov):
+        scale = float(h[ov[-1]] / r[ov[-1]])
+    elif (new.index.min() - h.index.max()).days <= 14:
+        scale = float(h.iloc[-1] / new.iloc[0])
+    else:
+        print(f"  [가락] 히스토리({h.index.max():%m/%d})와 최근치({new.index.min():%m/%d}) 공백이 "
+              "14일을 넘어 접합하지 않는다 — `fetch_daily.py --force --only agri` 로 재구축할 것")
+        return 0
+    out = pd.concat([h, new * scale])
+    out.name = h.name or "agri"
+    L.ensure_writable(fh)
+    out.to_frame().to_csv(fh, encoding="utf-8")
+    if verbose:
+        print(f"  [가락] 히스토리에 최근치 {len(new)}일 접합 "
+              f"({new.index.min():%m/%d}~{new.index.max():%m/%d}, 배율 {scale:.4f})")
+    return len(new)
+
+
 def run_job(name: str, cpi_start: str = "201501",
             rates_start: str = RATES_START) -> None:
     from bokml.collect import kosis_live as L
@@ -303,6 +340,7 @@ def run_job(name: str, cpi_start: str = "201501",
             L.fetch_garak()
         except Exception as e:                       # noqa: BLE001
             print(f"[가락 최근치] 실패 — {type(e).__name__}: {e}")
+        extend_garak_hist()
     elif name == "fx":
         fetch_fx()
     elif name == "core":
