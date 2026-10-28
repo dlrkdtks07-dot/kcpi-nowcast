@@ -186,8 +186,9 @@ python cli.py compare --levels l1,l3,l5,l6
 (없으면 시나리오표는 재구성 근원으로 대신하고 표 제목에 그렇게 적는다).
 
 운영은 `KCPI.bat` 하나로 한다. **메뉴는 3개로 유지 — 늘리지 말 것** — 공표월 감지·재계산 판단은 각 도구가 스스로 한다 (단계별 종료코드는 `out/logs/kcpi_runs.log`). 수집 단계는 `fetch_daily.py`(KOSIS CPI·오피넷·금리·환율·가락)
-→ `fetch_kamis.py`(최근 14일) → `fetch_garak_items.py --years 1`. 가끔:
-`fetch_fred.py`, `fetch_weather.py`, `fetch_macro.py --probe`, `discover.py plan`.
+→ `fetch_kamis.py`(최근 14일) → `fetch_garak_items.py --years 1` → `fetch_monthly.py`
+(기상·FRED·ECOS/KOSIS 거시 — 연구 ML 전용, 공표시차 기준으로 묵었을 때만 최근 12개월 재수집, 하루 1회,
+실패해도 계속). 가끔: `fetch_macro.py --probe`, `discover.py plan`.
 
 ## 열린 과제
 
@@ -195,3 +196,6 @@ python cli.py compare --levels l1,l3,l5,l6
    적재 제외). 웹 CSV(평균판매가격>제품별>일간)로 백필하기 전까지 LPG 는 휘발유 대용.
 2. `config/public_holidays.csv` 2026-05-01 노동절이 실제 공휴일인지 확인 (표에는 들어 있다).
 3. 2025년 기준 개편(455품목, 2026-12 예정) 대응.
+4. 끊긴 외생 계열(연구 ML 만 영향, 2026-10-28 확인): FRED `CN_CPI` 2025-04 에서 멈춤(대체 `CN_CPI_alt` 도 미수집),
+   KOSIS 전세·월세가격지수 2026-01 에서 멈춤(통계표 개편 의심 — `fetch_macro.py --probe`),
+   ECOS `MAC_kospi` 2026-06 에서 멈춤. 윈도우에서 응답 확인 후 코드 교체.

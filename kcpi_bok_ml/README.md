@@ -46,7 +46,7 @@ kcpi_bok_ml/
     drivers.py data.py nowcast.py report.py      연구 ML 트랙
   tools/
     fetch_daily.py fetch_kamis.py fetch_garak_items.py   매일 수집
-    fetch_fred.py fetch_weather.py fetch_macro.py discover.py probe_cpi_history.py
+    fetch_monthly.py(매일, 아래 셋을 묵었을 때만) fetch_fred.py fetch_weather.py fetch_macro.py discover.py probe_cpi_history.py
     extend_cpi_history.py build_group_events.py           가끔 / 연구용 수집
     release_review.py track_record.py forecast_changes.py scenario_table.py error_trace.py error_trace_page.py eval_kamis.py kamis_coverage.py
     make_dashboard.py

@@ -434,11 +434,11 @@ def main() -> int:
     # 7월분이 최신인 게 정상이다. 일수 하나로 재면 매달 오경보가 뜬다
     # (2026-09-03 에 macro_kosis 가 그렇게 걸렸다).
     EXTRA = (("opinet_products.csv", 10, "KCPI.bat 이 매일 수집"),
-             ("weather_monthly.csv", 75, "tools/fetch_weather.py"),
-             ("macro_fred.csv",      75, "tools/fetch_fred.py"),
+             ("weather_monthly.csv", 75, "fetch_monthly 자동 - 실패면 fetch_weather.py 직접"),
+             ("macro_fred.csv",      75, "fetch_monthly 자동 - 실패면 fetch_fred.py 직접"),
              ("garak_items.csv",     15, "tools/fetch_garak_items.py"),
-             ("macro_ecos.csv",      95, "tools/fetch_macro.py"),
-             ("macro_kosis.csv",     95, "tools/fetch_macro.py"))
+             ("macro_ecos.csv",      95, "fetch_monthly 자동 - 실패면 fetch_macro.py 직접"),
+             ("macro_kosis.csv",     95, "fetch_monthly 자동 - 실패면 fetch_macro.py 직접"))
     print()
     for fn, lim, how in EXTRA:
         ts = _last_obs(CACHE / fn)
