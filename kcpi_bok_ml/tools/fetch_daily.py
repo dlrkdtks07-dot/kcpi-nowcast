@@ -433,12 +433,10 @@ def main() -> int:
     # 뒤처진다** — 서비스업생산·PPI 는 익월 하순~익익월 공표라 9월 초에
     # 7월분이 최신인 게 정상이다. 일수 하나로 재면 매달 오경보가 뜬다
     # (2026-09-03 에 macro_kosis 가 그렇게 걸렸다).
+    # 기상·FRED·ECOS/KOSIS 거시(weather_monthly, macro_*)는 연구 ML 전용이라 여기서 보지 않는다
+    # (2026-10-28). 연구 ML 을 돌리기 전에 `python tools/fetch_monthly.py` 로 갱신할 것.
     EXTRA = (("opinet_products.csv", 10, "KCPI.bat 이 매일 수집"),
-             ("weather_monthly.csv", 75, "fetch_monthly 자동 - 실패면 fetch_weather.py 직접"),
-             ("macro_fred.csv",      75, "fetch_monthly 자동 - 실패면 fetch_fred.py 직접"),
-             ("garak_items.csv",     15, "tools/fetch_garak_items.py"),
-             ("macro_ecos.csv",      95, "fetch_monthly 자동 - 실패면 fetch_macro.py 직접"),
-             ("macro_kosis.csv",     95, "fetch_monthly 자동 - 실패면 fetch_macro.py 직접"))
+             ("garak_items.csv",     15, "tools/fetch_garak_items.py"))
     print()
     for fn, lim, how in EXTRA:
         ts = _last_obs(CACHE / fn)

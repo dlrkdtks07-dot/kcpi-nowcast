@@ -67,14 +67,11 @@ echo [1/5] 데이터 수집 (KOSIS CPI, 오피넷, 금리/환율, 가락, KAMIS)
 set "RC=!errorlevel!"
 call :log fetch_daily !RC!
 if !RC! GEQ 2 goto :stalecpi
-REM 아래 셋은 실패해도 계속 (해당 드라이버만 낡음으로 표시된다)
+REM 아래 둘은 실패해도 계속 (해당 드라이버만 낡음으로 표시된다)
 %PY% tools\fetch_kamis.py
 call :log fetch_kamis !errorlevel!
 %PY% tools\fetch_garak_items.py --years 1
 call :log fetch_garak_items !errorlevel!
-REM 월별 외생변수(기상, FRED, ECOS/KOSIS 거시): 묵었을 때만, 하루 1회. 연구용이라 실패해도 계속
-%PY% tools\fetch_monthly.py
-call :log fetch_monthly !errorlevel!
 
 echo.
 echo [2/5] 품목군 검증 (1/2/9/23/30/33 품목군, 457품목, 가중치 990.7)

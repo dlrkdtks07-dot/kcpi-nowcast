@@ -186,9 +186,10 @@ python cli.py compare --levels l1,l3,l5,l6
 (없으면 시나리오표는 재구성 근원으로 대신하고 표 제목에 그렇게 적는다).
 
 운영은 `KCPI.bat` 하나로 한다. **메뉴는 3개로 유지 — 늘리지 말 것** — 공표월 감지·재계산 판단은 각 도구가 스스로 한다 (단계별 종료코드는 `out/logs/kcpi_runs.log`). 수집 단계는 `fetch_daily.py`(KOSIS CPI·오피넷·금리·환율·가락)
-→ `fetch_kamis.py`(최근 14일) → `fetch_garak_items.py --years 1` → `fetch_monthly.py`
-(기상·FRED·ECOS/KOSIS 거시 — 연구 ML 전용, 공표시차 기준으로 묵었을 때만 최근 12개월 재수집, 하루 1회,
-실패해도 계속). 가끔: `fetch_macro.py --probe`, `discover.py plan`.
+→ `fetch_kamis.py`(최근 14일) → `fetch_garak_items.py --years 1`.
+기상·FRED·ECOS/KOSIS 거시(`weather_monthly`, `macro_*`)는 **연구 ML 전용 — 운영 엔진은 읽지 않는다.**
+KCPI.bat 에서 빼고 신선도 경고에서도 뺐다(2026-10-28). 연구 ML 을 돌리기 전에
+`python tools/fetch_monthly.py`(묵은 원천만 최근 12개월 재수집). 가끔: `fetch_macro.py --probe`, `discover.py plan`.
 
 ## 열린 과제
 

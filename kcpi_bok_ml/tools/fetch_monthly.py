@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""월별 외생변수 자동 갱신 (2026-10-28). KCPI.bat [1] 이 매일 부른다.
+"""월별 외생변수 갱신 (2026-10-28). 연구 ML 을 돌리기 전에 손으로 실행한다 (KCPI.bat 에는 없음).
 
 기상(fetch_weather) · FRED(fetch_fred) · ECOS/KOSIS 거시(fetch_macro) 는 연구 ML 트랙
 전용이라 운영 예측에는 안 쓰이지만, 손으로만 돌리다 보니 2~3개월씩 묵었다.
@@ -9,7 +9,7 @@
 - 기대 최신월: 기상 = 전월, 그 밖 = 전전월 (산업활동·PPI·미 CPI 는 익월 하순 공표)
 - 같은 날 같은 원천은 한 번만 시도 (out/diag/fetch_monthly_state.json) — 원천이 아직
   공표 전이면 매일 한 번 확인하고 넘어간다.
-- 실패해도 종료코드 0. 운영 예측과 무관하므로 KCPI.bat 을 멈추지 않는다.
+- 실패해도 종료코드 0.
 - 윈도우 호스트에서만 수집된다 (컨테이너·VM 은 403).
 
     python tools/fetch_monthly.py [--force] [--dry-run]
